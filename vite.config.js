@@ -19,7 +19,7 @@ export default defineConfig({
       partialDirectory: resolve(__dirname, folder.src),
     }),
   ],
-  base: "",
+  base: '/ParroquiaPatriarcaSanJose/',
   // logLevel: 'error', // if you want to disable logging use 'info' | 'warn' | 'error' | 'silent'
   clearScreen: true,
   root: path.resolve(__dirname, folder.src),
