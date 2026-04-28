@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-mode="light" dir="ltr">
+
+<head>
+  {{> partials/title-meta title="Team Detail" }} {{> partials/head-css }}
+</head>
+
+<body class="overflow-hidden">
+  {{> partials/header}} {{> partials/loader}}
+
+  <div
+    class="bg-[url('/assets/images/breadcrumb-img/teamdetail.png')] bg-center bg-cover bg-no-repeat pt-[150px] sm:pt-[219px] pb-[80px] sm:pb-[139px] overflow-hidden">
+    <div class="flex flex-col justify-center items-center gap-1 sm:gap-[10px]">
+      <h2 data-cursor="-opaque"
+        class="text-[30px] sm:text-[40px] lg:text-[44px] leading-[30px] sm:leading-[56px] font-bold text-secondary-white">
+        Team Detail
+      </h2>
+      <div class="flex justify-center items-center gap-[10px]">
+        <a href="index.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Home</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="destination.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Team</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="destinationDetail.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Team Detail</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div
+    class="container py-[70px] sm:py-[80px] xl:py-[100px] flex flex-col-reverse xl:flex-row justify-center gap-10 lg:gap-[30px] xl:gap-[50px] items-start">
+    <div class="w-full xl:w-[69%] flex flex-col gap-[30px]">
+      <div class="flex flex-col gap-[10px]">
+        <h2 data-cursor="-opaque"
+          class="headline text-[30px] sm:text-[36px] md:text-[44px] leading-10 sm:leading-[46px] md:leading-[56px] font-bold text-secondary-black">
+          Meet Your Adventure Guide
+        </h2>
+        <div class="  ">
+          <p class="text-body2 text-secondary-black">
+            Sarah brings eight years of expertise in luxury outdoor
+            hospitality to our wilderness retreat. Her passion for creating
+            transformative experiences in nature began during her college
+            years as a wilderness guide in the Canadian Rockies, where she
+            discovered the profound impact of connecting people with pristine
+            natural environments.
+          </p>
+          <p class="text-body2 text-secondary-black">
+            As our Adventure Experience Director, Sarah curates bespoke
+            outdoor journeys that seamlessly blend luxury comfort with
+            authentic wilderness adventure. She specializes in crafting
+            personalized itineraries that respect both our guests' desires for
+            premium amenities and nature's inherent rhythms.V
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div
+          class="py-[10px] px-5 bg-secondary-white rounded-[20px] flex flex-col gap-[5px] justify-center items-center">
+          <img src="assets/images/team/teamIcon1.svg" alt="icon" />
+          <div class="">
+            <h3
+              class="counter text-[30px] sm:text-[36px] leading-[40px] sm:leading-[46px] font-bold text-secondary-black text-center"
+              data-target="500" data-suffix="+">
+              0
+            </h3>
+            <p class="text-body2 text-primary-dark text-center">
+              Adventures Led
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="py-[10px] px-5 bg-secondary-white rounded-[20px] flex flex-col gap-[5px] justify-center items-center">
+          <img src="assets/images/team/teamIcon2.svg" alt="icon" />
+          <div class="">
+            <h3
+              class="counter  text-[30px] sm:text-[36px] leading-[40px] sm:leading-[46px] font-bold text-secondary-black text-center"
+              data-target="2000" data-suffix="+">
+              0
+            </h3>
+            <p class="text-body2 text-primary-dark text-center">
+              Happy Guests
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="py-[10px] px-5 bg-secondary-white rounded-[20px] flex flex-col gap-[5px] justify-center items-center">
+          <img src="assets/images/team/teamIcon3.svg" alt="icon" />
+          <div class="">
+            <h3
+              class="counter  text-[30px] sm:text-[36px] leading-[40px] sm:leading-[46px] font-bold text-secondary-black text-center"
+              data-target="4" data-suffix="+">
+              0
+            </h3>
+            <p class="text-body2 text-primary-dark text-center">
+              Languages Spoken
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="py-[10px] px-5 bg-secondary-white rounded-[20px] flex flex-col gap-[5px] justify-center items-center">
+          <img src="assets/images/team/teamIcon4.svg" alt="icon" />
+          <div class="">
+            <h3
+              class="counter  text-[30px] sm:text-[36px] leading-[40px] sm:leading-[46px] font-bold text-secondary-black text-center"
+              data-target="15">
+              0
+            </h3>
+            <p class="text-body2 text-primary-dark text-center">
+              Industry Awards
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-5">
+        <div class="flex flex-col gap-[10px]">
+          <h4 class="headline text-[24px] sm:text-[28px] leading-[30px] sm:leading-9 font-bold text-secondary-black">
+            Signature Experiences
+          </h4>
+          <p class="text-body2 text-secondary-black">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus. Nullam quis imperdiet augue. Vestibulum
+            auctor ornare leo, non suscipit magna interdum eu. Curabitur
+            pellentesque nibh nibh, at maximus ante.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <div class="flex flex-col sm:flex-row justify-start items-start gap-[10px]">
+            <img src="assets/images/team/teamIcon1.svg" alt="icon" />
+            <div class="">
+              <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black">
+                Starlight Wilderness Dinners
+              </h5>
+              <p class="text-body3 text-secondary-black">
+                Dine intimately under mountain skies, relishing fire-cooked,
+                locally-sourced cuisine. Connect with nature and indulge in
+                culinary experiences thoughtfully prepared by our talented
+                wilderness chefs.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row justify-start items-start gap-[10px]">
+            <img src="assets/images/team/teamIcon2.svg" alt="icon" />
+            <div class="">
+              <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black">
+                Forest Meditation Retreats
+              </h5>
+              <p class="text-body3 text-secondary-black">
+                Experience tranquil mindfulness in ancient forests, guided by
+                traditions of forest bathing. Discover inner peace, foster
+                deeper nature connections, and renew your spirit through
+                calming retreat sessions.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row justify-start items-start gap-[10px]">
+            <img src="assets/images/team/teamIcon3.svg" alt="icon" />
+            <div class="">
+              <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black">
+                Wildlife Photography
+              </h5>
+              <p class="text-body3 text-secondary-black">
+                Join expert-led wildlife photography journeys, capturing
+                stunning native animal moments. Enjoy eco-friendly practices,
+                luxury comfort, and learn respectful ways to photograph
+                wildlife in settings.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row justify-start items-start gap-[10px]">
+            <img src="assets/images/team/teamIcon4.svg" alt="icon" />
+            <div class="">
+              <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black">
+                Heritage Trail Adventures
+              </h5>
+              <p class="text-body3 text-secondary-black">
+                Embark on culturally-rich trails, guided knowledge. Learn
+                about traditional stewardship and explore regional heritage,
+                gaining immersive, authentic insight into local customs and
+                natural landscapes.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-5">
+        <div class="flex flex-col gap-[10px]">
+          <h4 class="headline text-[24px] sm:text-[28px] leading-[30px] sm:leading-9 font-bold text-secondary-black">
+            Expertise Areas
+          </h4>
+          <p class="text-body2 text-secondary-black">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. sit amet sapien fringilla, mattis
+            ligula consectetur, ultrices mauris. Maecenas vitae mattis tellus.
+            Nullam quis imperdiet augue. Vestibulum auctor ornare leo, non
+            suscipit magna interdum eu. Curabitur pellentesque nibh nibh, at
+            maximus ante fermentum sit amet. Pellentesque commodo lacus at
+            sodales sodales. Quisque.
+          </p>
+        </div>
+
+        <div class="grid  grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+          <div class="">
+            <div class="flex justify-between items-center">
+              <p class="text-body1 text-secondary-black font-bold">
+                Outdoor Leadership
+              </p>
+              <p class="text-body1 text-secondary-black font-bold">95%</p>
+            </div>
+
+            <div
+              class="flex w-full h-2 sm:h-[10px] bg-secondary-white rounded-full overflow-hidden mt-[10px] sm:mt-[15px]"
+              role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+              <div
+                class="flex flex-col justify-center overflow-hidden bg-primary-dark text-xs text-secondary-white text-center whitespace-nowrap transition duration-500"
+                style="width: 95%"></div>
+            </div>
+          </div>
+
+          <div class="">
+            <div class="flex justify-between items-center">
+              <p class="text-body1 text-secondary-black font-bold">
+                Guest Experience Design
+              </p>
+              <p class="text-body1 text-secondary-black font-bold">92%</p>
+            </div>
+
+            <div
+              class="flex w-full h-2 sm:h-[10px] bg-secondary-white rounded-full overflow-hidden mt-[10px] sm:mt-[15px]"
+              role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+              <div
+                class="flex flex-col justify-center overflow-hidden bg-primary-dark text-xs text-secondary-white text-center whitespace-nowrap transition duration-500"
+                style="width: 92%"></div>
+            </div>
+          </div>
+
+          <div class="">
+            <div class="flex justify-between items-center">
+              <p class="text-body1 text-secondary-black font-bold">
+                Nature Interpretation
+              </p>
+              <p class="text-body1 text-secondary-black font-bold">98%</p>
+            </div>
+
+            <div
+              class="flex w-full h-2 sm:h-[10px] bg-secondary-white rounded-full overflow-hidden mt-[10px] sm:mt-[15px]"
+              role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+              <div
+                class="flex flex-col justify-center overflow-hidden bg-primary-dark text-xs text-secondary-white text-center whitespace-nowrap transition duration-500"
+                style="width: 98%"></div>
+            </div>
+          </div>
+
+          <div class="">
+            <div class="flex justify-between items-center">
+              <p class="text-body1 text-secondary-black font-bold">
+                Wilderness Safety
+              </p>
+              <p class="text-body1 text-secondary-black font-bold">96%</p>
+            </div>
+
+            <div
+              class="flex w-full h-2 sm:h-[10px] bg-secondary-white rounded-full overflow-hidden mt-[10px] sm:mt-[15px]"
+              role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100">
+              <div
+                class="flex flex-col justify-center overflow-hidden bg-primary-dark text-xs text-secondary-white text-center whitespace-nowrap transition duration-500"
+                style="width: 96%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-full xl:w-[31%] xl:sticky xl:top-[100px]">
+      <div class="flex flex-col gap-[30px] lg:gap-[50px]">
+        <img src="assets/images/team/teamDetail.png" alt="texm" class="w-[288px] sm:w-[600px] xl:w-full" />
+
+        <div class="bg-secondary-white rounded-[30px]">
+          <div
+            class="flex flex-col sm:flex-row justify-start items-start sm:items-center gap-[10px] py-[10px] px-5 rounded-t-[20px] bg-primary-dark">
+            <img src="assets/images/team/teamProfile.svg" alt="team" />
+            <h6 class="text-[20px] leading-7 font-bold text-secondary-white">
+              Over 5k+ Tourist
+            </h6>
+          </div>
+
+          <div class="p-5 flex flex-col gap-[13px]">
+            <div class="flex justify-start items-center gap-[10px]">
+              <div class="size-[50px] sm:size-[60px] bg-primary-dark rounded-full text-center text-secondary-white">
+                <i class="ri-phone-fill text-[30px] leading-[50px] sm:leading-[60px]"></i>
+              </div>
+              <div class="">
+                <h5 class="text-[24ox] leading-8 font-bold text-secondary-black">
+                  Call Us On
+                </h5>
+                <p class="text-body2 text-secondary-black">
+                  +(321) 9124244559
+                </p>
+              </div>
+            </div>
+            <div class="flex justify-start items-center gap-[10px]">
+              <div class="size-[50px] sm:size-[60px] bg-primary-dark rounded-full text-center text-secondary-white">
+                <i class="ri-mail-fill text-[30px] leading-[50px] sm:leading-[60px]"></i>
+              </div>
+              <div class="">
+                <h5 class="text-[24ox] leading-8 font-bold text-secondary-black">
+                  Email Us
+                </h5>
+                <p class="text-body2 text-secondary-black">
+                  WildVenture@gmail.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-[20px] bg-primary-dark flex flex-col gap-4 sm:gap-[30px] items-start">
+          <h5 class="text-[24px] leading-8 font-bold text-secondary-white">
+            Follow Us On :
+          </h5>
+          <div class="flex justify-start xl:justify-between gap-5 xl:gap-0 items-center w-full">
+            <a href="#"
+              class="size-[40px] sm:size-[60px] bg-primary-light hover:bg-secondary-black rounded-full text-center text-secondary-black hover:text-primary-light transition-all duration-500 ease-linear">
+              <i class="ri-facebook-circle-fill text-[22px]  sm:text-[30px] leading-[40px] sm:leading-[60px]"></i>
+            </a>
+
+            <a href="#"
+              class="size-[40px] sm:size-[60px] bg-primary-light hover:bg-secondary-black rounded-full text-center text-secondary-black hover:text-primary-light transition-all duration-500 ease-linear">
+              <i class="ri-instagram-fill text-[22px]  sm:text-[30px] leading-[40px] sm:leading-[60px]"></i>
+            </a>
+
+            <a href="#"
+              class="size-[40px] sm:size-[60px] bg-primary-light hover:bg-secondary-black rounded-full text-center text-secondary-black hover:text-primary-light transition-all duration-500 ease-linear">
+              <i class="ri-twitter-x-line text-[22px]  sm:text-[30px] leading-[40px] sm:leading-[60px]"></i>
+            </a>
+
+            <a href="#"
+              class="size-[40px] sm:size-[60px] bg-primary-light hover:bg-secondary-black rounded-full text-center text-secondary-black hover:text-primary-light transition-all duration-500 ease-linear">
+              <i class="ri-youtube-fill text-[22px]  sm:text-[30px] leading-[40px] sm:leading-[60px]"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{>partials/footer}} {{> partials/back-to-top}} {{>
+  partials/vendor-scripts}}
+
+  <script type="module" src="assets/js/counter.js"></script>
+</body>
+
+</html>

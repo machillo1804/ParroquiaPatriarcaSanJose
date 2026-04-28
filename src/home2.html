@@ -1,0 +1,1402 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-mode="light" dir="ltr">
+
+<head>
+  {{> partials/title-meta title="Home2" }} {{> partials/head-css }}
+</head>
+
+
+<body class="overflow-hidden">
+  {{> partials/header2}} {{> partials/loader}}
+
+  <div
+    class="relative sm:h-dvh content-center bg-[url('/assets/images/home2/bannerBg.png')] bg-cover bg-bottom bg-no-repeat pt-[115px] sm:pt-[140px] pb-[60px] w-full bg-fixed banner-background-overlay overflow-hidden">
+    <div class="container relative z-[5]">
+      <div class="flex flex-col gap-[50px] md:gap-[80px] lg::gap-[100px]">
+        <div class="flex flex-col gap-5 md:gap-[30px] xl:gap-10 justify-center items-center lg:w-[870px] mx-auto">
+          <div class="flex flex-col gap-[10px]">
+            <div data-aos="fade-up" data-aos-duration="300" class="flex justify-center items-center gap-[10px]">
+              <img src="assets/images/home2/subIcon.svg" alt="icon" />
+              <p class="text-body2 sm:text-body1 font-bold text-primary-dark">
+                Welcome To WildVenture
+              </p>
+            </div>
+
+            <div class="">
+              <h1 data-cursor="-opaque"
+                class="text-center text-[28px] sm:text-[40px] md:text-[44px] xl:text-[56px] leading-[42px] sm:leading-[50px] md:leading-[56px] xl:leading-[68px] font-bold text-secondary-white headline">
+                Unforgettable Stays,
+              </h1>
+              <h1 data-cursor="-opaque"
+                class="text-center text-[28px] sm:text-[40px] md:text-[44px] xl:text-[56px] leading-[42px] sm:leading-[50px] md:leading-[56px] xl:leading-[68px] font-bold text-secondary-white headline">
+                Extraordinary Destinations Await
+              </h1>
+            </div>
+
+            <p data-aos="fade-up" data-aos-duration="300"
+              class="text-body2 md::text-body1 text-secondary-white text-center">
+              Escape to extraordinary wilderness retreats where comfort and
+              nature unite. Experience premium glamping, gourmet dining under
+              stars, and unforgettable adventures in pristine natural
+              settings.
+            </p>
+          </div>
+
+          <a data-aos="fade-up" data-aos-duration="300" href="contact.html"
+            class="flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-white before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 xl:px-[22px] py-[6px] md:py-2 xl:py-[10px] overflow-hidden rounded-[10px] group">
+            <p
+              class="text-body3 md:text-body2 xl:text-body1 font-bold text-secondary-white group-hover:text-primary-dark transition-all duration-500 ease-linear">
+              Book Now
+            </p>
+            <span
+              class="bg-secondary-white group-hover:bg-primary-dark p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <div class="flex flex-col lg:flex-row bg-[#FFFFFF1A] backdrop-blur-[30px] rounded-[20px] p-5 lg:p-0">
+          <div class="lg:w-[22%] content-center lg:border-r border-[#ffffff4f] pb-5 lg:pb-0">
+            <p class="lg:py-[24px] lg:px-5 text-body1 font-bold text-secondary-white">
+              Contact Us For More Information
+            </p>
+          </div>
+          <div
+            class="lg:w-[78%] flex flex-wrap items-center justify-start xl:justify-between lg:p-[24px] gap-x-10 xl:gap-x-0 gap-y-[20px] sm:gap-y-[30px] lg:gap-y-[50px] xl:gap-y-0">
+            <div class="flex justify-center items-center gap-[10px] hero-benefit-item">
+              <a href="#" class="hero-benefit-item">
+                <div class="size-10 md:size-[60px] text-center rounded-[30px] icon-box">
+                  <i class="ri-phone-fill text-[18px] md:text-[35px] leading-10 md:leading-[60px]"></i>
+                </div>
+              </a>
+
+              <div class="">
+                <h5 class="text-[20px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                  Call Us On
+                </h5>
+                <p class="text-body2 text-secondary-white">
+                  +(321) 9124244559
+                </p>
+              </div>
+            </div>
+
+            <div class="flex justify-center items-center gap-[10px] hero-benefit-item">
+              <a href="#" class="hero-benefit-item">
+                <div class="size-10 md:size-[60px] text-center rounded-[30px] icon-box">
+                  <i class="ri-mail-fill text-[18px] md:text-[35px] leading-10 md:leading-[60px]"></i>
+                </div>
+              </a>
+
+              <div class="">
+                <h5 class="text-[20px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                  Email Us
+                </h5>
+                <p class="text-body2 text-secondary-white">
+                  WildVenture@gmail.com
+                </p>
+              </div>
+            </div>
+
+            <div class="flex justify-center items-center gap-[10px] hero-benefit-item">
+              <a href="#" class="hero-benefit-item">
+                <div class="size-10 md:size-[60px] text-center rounded-[30px] icon-box">
+                  <i class="ri-map-pin-fill text-[18px] md:text-[35px] leading-10 md:leading-[60px]"></i>
+                </div>
+              </a>
+
+              <div class="">
+                <h5 class="text-[20px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                  Our Location
+                </h5>
+                <p class="text-body2 text-secondary-white">
+                  123 North Tower, New York
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- about  -->
+  <div
+    class="relative bg-[url('/assets/images/home2/aboutBg.png')] bg-bottom bg-cover bg-no-repeat bg-fixed py-[50px]    aboutBanner-overlay overflow-hidden">
+    <div class="grid grid-cols-1 xl:grid-cols-2 items-center gap-[30px] xl:gap-5 container">
+      <div class="relative sm:pl-[80px] w-[288px] sm:w-[600px] xl:w-auto">
+        <img src="assets/images/home2/about.png" alt="about" class="w-full" />
+
+        <div
+          class="flex flex-col sm:flex-row justify-center items-center gap-[10px] bg-primary-dark py-[10px] px-[10px] sm:px-5 rounded-[20px] sm:rounded-[120px] absolute bottom-5 sm:bottom-[30px] left-0">
+          <img src="assets/images/home2/aboutProfile.svg" alt="profile" />
+          <p class="text-body2 sm:text-body1 text-secondary-white font-bold max-w-[94px]">
+            5K+ Happy Campers
+          </p>
+        </div>
+      </div>
+
+      <div class="">
+        <div data-aos="fade-up" data-aos-offset="500" class="flex justify-start items-center gap-[10px]">
+          <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+          <p class="text-body1 font-bold text-primary-dark">
+            About WildVenture
+          </p>
+        </div>
+
+        <div class="mt-[10px]">
+          <h1 data-cursor="-opaque"
+            class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold">
+            Discover Our Story, Mission, Values, and Journey
+          </h1>
+        </div>
+
+        <p class="mt-[10px] text-secondary-black">
+          From luxury glamping in remote wilderness to guided adventures with
+          expert naturalists, every detail is designed to create memories that
+          last a lifetime while respecting the pristine environments we
+          explore.
+        </p>
+
+        <div class="mt-5 sm:mt-[25px] grid grid-cols-1 sm:grid-cols-3 items-center gap-[15px] sm:gap-[50px]">
+          <div class="p-5 bg-secondary-white rounded-[10px] border-b-2 border-primary-dark flex flex-col items-center">
+            <h3 class="counter text-[36px] leading-[46px] font-bold text-secondary-black" data-target="2500"
+              data-suffix="+">
+              0
+            </h3>
+            <p class="text-secondary-black text-body2">Nights Booked</p>
+          </div>
+
+          <div class="p-5 bg-secondary-white rounded-[10px] border-b-2 border-primary-dark flex flex-col items-center">
+            <h3 data-target="1200" class="counter text-[36px] leading-[46px] font-bold text-secondary-black">
+              0
+            </h3>
+            <p class="text-secondary-black text-body2">Happy Campers</p>
+          </div>
+
+          <div class="p-5 bg-secondary-white rounded-[10px] border-b-2 border-primary-dark flex flex-col items-center">
+            <h3 data-target="98" data-suffix="+"
+              class="counter text-[36px] leading-[46px] font-bold text-secondary-black">
+              0
+            </h3>
+            <p class="text-secondary-black text-body2">Satisfaction Rate</p>
+          </div>
+        </div>
+
+        <div class="flex justify-start items-start">
+          <a href="abouts.html"
+            class="mt-[25px] sm:mt-10 xl:mt-[50px] flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-white before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 py-[6px] md:py-2 overflow-hidden rounded-[10px] group">
+            <p
+              class="text-body3 md:text-body2 font-bold text-secondary-white group-hover:text-primary-dark transition-all duration-500 ease-linear">
+              Explore Now
+            </p>
+            <span
+              class="bg-secondary-white group-hover:bg-primary-dark p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- service  -->
+  <div class="pt-[70px] md:pt-[80px] xl:pt-[100px] container overflow-hidden">
+    <div class="relative">
+      <div class="w-full lg:w-[52%] xl:w-[40%]">
+        <div data-aos="fade-up" data-aos-offset="500"
+          class="flex justify-center sm:justify-start items-center gap-[10px]">
+          <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+          <p class="text-body1 font-bold text-primary-dark">
+            Service WildVenture
+          </p>
+        </div>
+
+        <div class="mt-[10px]">
+          <h1 data-cursor="-opaque"
+            class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center sm:text-left">
+            Discover Our Signature Adventure Services
+          </h1>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="1000"
+        class="swiper serviceSlider2 mt-[30px] md:mt-10 xl:mt-[50px] w-[288px] sm:w-full mx-auto sm:mx-0">
+        <div class="swiper-wrapper cursor-pointer">
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg1.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Luxury Tents
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Premium accommodations with hotel-quality amenities
+                      nestled in pristine natural settings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg2.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon2.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Curated Adventures
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Expert-guided experiences from sunrise hikes to
+                      stargazing sessions and wilderness exploration.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg3.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon3.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Family Retreats
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Multi-generational adventures designed to create lasting
+                      memories for the whole family.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg4.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon4.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Private Dining
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Gourmet meals prepared by expert chefs using local
+                      ingredients in stunning outdoor settings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg5.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon5.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Wellness Retreats
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Rejuvenating spa treatments and wellness programs in
+                      harmony with natural surroundings.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <div class="swiper-slide">
+            <a href="service.html" data-cursor-text="View">
+              <div class="relative about-icon-wrapper overflow-hidden group">
+                <div class="overflow-hidden rounded-[30px]">
+                  <img src="assets/images/home2/serviceImg6.png" alt="serviceImg"
+                    class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+                </div>
+                <div
+                  class="p-4 md:p-5 absolute top-0 bottom-0 left-0 right-0 w-full h-full flex flex-col justify-between items-start">
+                  <div class="about-icon size-[50px] xl:size-[70px] flex justify-center items-center rounded-full">
+                    <img src="./assets/images/service-img/service-icon6.svg" alt="img" class="w-[35px] xl:w-auto" />
+                  </div>
+
+                  <div
+                    class="flex flex-col gap-[5px] sm:gap-[10px] translate-y-[140px] group-hover:translate-y-0 transition-all duration-500 ease-linear">
+                    <h5 class="text-[22px] md:text-[24px] leading-7 md:leading-8 font-bold text-secondary-white">
+                      Custom Expeditions
+                    </h5>
+                    <p class="text-body2 xl:text-body1 text-secondary-white">
+                      Tailored adventures designed specifically for your
+                      interests and adventure level.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="flex justify-center items-center gap-5 md:gap-10    relative lg:absolute mt-[30px] lg:mt-0 lg:top-[98px] lg:right-0">
+        <div
+          class="service-prev cursor-pointer py-[9px] md:py-[12.5px] px-[5.5px] md:px-[9px] bg-primary-dark hover:bg-secondary-black rounded-lg md:rounded-[15px] text-center transition-all duration-500 ease-linear">
+          <svg class="w-[22px]    h-[15px]   " viewBox="0 0 27 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M1.25 10.25L10.25 19.25M1.25 10.25L10.25 1.25M1.25 10.25L17 10.25M25.25 10.25L21.5 10.25"
+              stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+        <div
+          class="service-next cursor-pointer py-[9px] md:py-[12.5px] px-[5.5px] md:px-[9px] bg-primary-dark hover:bg-secondary-black rounded-lg md:rounded-[15px] text-center transition-all duration-500 ease-linear">
+          <svg class="w-[22px]    h-[15px]   " viewBox="0 0 27 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M25.25 10.25L16.25 19.25M25.25 10.25L16.25 1.25M25.25 10.25L9.5 10.25M1.25 10.25L5 10.25"
+              stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- destination  -->
+  <div class="pt-[70px] md:pt-[80px] xl:pt-[100px] container sm:px-0 overflow-hidden">
+    <div class="">
+      <div data-aos="fade-up" data-aos-offset="500" class="flex justify-center items-center gap-[10px]">
+        <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+        <p class="text-body1 font-bold text-primary-dark">
+          Featured Destinations
+        </p>
+      </div>
+
+      <div class="mt-[10px]">
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Explore Unforgettable
+        </h1>
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Glamping Destinations
+        </h1>
+      </div>
+    </div>
+
+    <div data-aos="fade-up" data-aos-offset="500" class="destination-layout mt-[30px] md:mt-10 xl:mt-[50px]">
+      <div class="destination-wrapper">
+        <div class="destination-inner-wrapper relative z-[1]">
+          <div class="destination-inner relative flex flex-wrap">
+            <div
+              class="destination-item w-full sm:w-[50%] xl:w-[25%] flex flex-col justify-end relative z-[3] destination-icon-wrapper group">
+              <a href="destinationDetail.html" data-cursor-text="View">
+                <div data-index="1"
+                  class="destination-item-inner pt-[100px] sm:pt-[300px] xl:pt-[425px] sm:border-r border-b xl:border-b-0 border-[#FFFFFF66]">
+                  <div class="p-4 sm:p-5">
+                    <div
+                      class="destination-icon size-[60px] sm:size-[70px] flex justify-center items-center rounded-full">
+                      <svg class="relative z-[2]" width="50" height="36" viewBox="0 0 50 36" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          class="fill-secondary-white group-hover:fill-primary-dark transition-all duration-500 ease-linear"
+                          fill-rule="evenodd" clip-rule="evenodd"
+                          d="M5.08685 0.11988C3.26718 0.63151 1.75348 2.20412 1.38523 3.96568C0.718535 7.15468 3.12758 10.1567 6.35327 10.1567C9.1496 10.1567 11.4299 7.83783 11.4299 4.99413C11.4299 4.18422 11.2302 3.89153 10.6759 3.88888C10.4009 3.88761 10.3151 3.95755 9.99251 4.44587C9.48466 5.21493 8.78818 5.59236 8.00336 5.52379C6.93893 5.43073 6.15538 4.64942 6.08021 3.60598C6.01177 2.65687 6.49463 1.87547 7.3969 1.47502C7.76994 1.30957 7.92731 1.17958 7.97222 1.00003C8.06174 0.64209 7.94557 0.286113 7.69545 0.151814C7.34877 -0.0343051 5.70698 -0.054386 5.08685 0.11988ZM16.2306 0.685583C15.7779 1.1692 16.0978 1.92827 16.7544 1.92827C17.1992 1.92827 17.4827 1.64233 17.4827 1.19359C17.4827 0.513374 16.6922 0.192662 16.2306 0.685583ZM5.12844 1.70786C4.85138 2.34831 4.69967 2.92645 4.69801 3.34865C4.69576 3.87184 4.87686 4.67362 5.08598 5.0674C5.87822 6.5588 7.90173 7.31298 9.41192 6.67988L9.77832 6.52618L9.61743 6.83847C9.34222 7.37244 8.57926 8.10623 7.96568 8.42685C7.42248 8.71083 7.30494 8.73404 6.40208 8.73512C5.51124 8.7362 5.37027 8.70975 4.79124 8.43312C3.77514 7.94774 3.04557 7.08474 2.74703 6.01485C2.56525 5.36333 2.65799 4.16443 2.93779 3.54897C3.21574 2.93742 4.02096 2.07599 4.5954 1.77565C5.12864 1.49677 5.22509 1.48452 5.12844 1.70786ZM34.958 1.60599C34.4361 1.79838 34.2817 2.52845 34.6835 2.90402C35.1427 3.33327 35.9342 2.99022 35.9342 2.36192C35.9342 2.04239 35.665 1.6344 35.4541 1.6344C35.4048 1.6344 35.3059 1.61588 35.2345 1.59316C35.1629 1.57053 35.0385 1.57631 34.958 1.60599ZM25.867 4.47584C25.5826 4.64256 25.4523 5.10806 25.6023 5.42201C25.9746 6.20155 27.0502 5.92806 27.0502 5.05379C27.0502 4.57997 26.3079 4.21733 25.867 4.47584ZM38.9021 8.53411C38.4065 8.74923 38.3149 9.32169 38.7122 9.72027C39.1233 10.1328 39.7199 9.99485 39.9307 9.43855C40.1714 8.803 39.5471 8.25405 38.9021 8.53411ZM24.0239 8.58564C23.8308 8.63432 23.4501 9.19552 22.1911 11.2876C21.317 12.7398 20.5655 13.9406 20.5209 13.9559C20.4764 13.9713 19.9613 13.1793 19.3762 12.1959C18.7912 11.2127 18.2098 10.2854 18.0842 10.1354C17.8144 9.81324 17.3057 9.7622 17.0744 10.0342C16.9943 10.1286 16.3658 11.1424 15.6778 12.2872C14.9898 13.4322 14.3999 14.3688 14.3667 14.3688C14.3336 14.3688 13.8742 13.643 13.3458 12.7558C12.8175 11.8687 12.3271 11.0944 12.2561 11.0353C12.185 10.9761 11.9591 10.9415 11.754 10.9585L11.3811 10.9893L9.69465 13.7811C7.7877 16.9381 7.52479 17.4131 7.52479 17.7009C7.52479 18.2543 8.16435 18.8456 8.66 18.7506C8.7874 18.7261 8.89157 18.7198 8.89157 18.7366C8.89157 18.7532 8.47422 19.4581 7.96412 20.3029C6.99195 21.9128 6.90984 22.165 7.18408 22.6972C7.36674 23.0515 7.60514 23.185 8.0553 23.185C8.24675 23.185 8.40344 23.206 8.40344 23.2318C8.40344 23.2575 7.87625 24.1492 7.23191 25.2134C5.98014 27.2807 5.90819 27.4882 6.24842 28.0483C6.53876 28.5259 6.96276 28.621 7.72844 28.3802C8.33949 28.1881 9.65999 28.1069 10.0063 28.2403C10.1402 28.2919 10.1607 28.5693 10.1607 30.3329V32.3661L8.5323 32.6844C5.64626 33.2485 0.460995 34.5937 0.129552 34.8642C-0.0833728 35.0381 -0.0213796 35.6921 0.224543 35.8649C0.528553 36.0786 0.637993 36.0653 2.13852 35.6317C13.9535 32.2178 26.7382 31.519 39.0369 33.6147C41.9076 34.1038 45.095 34.8323 47.8615 35.6317C49.362 36.0653 49.4715 36.0786 49.7755 35.8649C50.0214 35.6921 50.0833 35.039 49.8705 34.8628C49.4874 34.5456 43.4395 33.0232 40.4559 32.493C39.8215 32.3802 39.0717 32.2423 38.7898 32.1866L38.2773 32.0852V30.1925C38.2773 28.5569 38.2983 28.2917 38.4317 28.2403C38.742 28.1208 40.1117 28.1823 40.5348 28.3346C40.7698 28.4192 41.1558 28.4925 41.3928 28.4973C41.7591 28.5048 41.8649 28.4597 42.1006 28.195C42.3137 27.9556 42.3771 27.7882 42.3754 27.469C42.3735 27.1134 42.2077 26.7823 41.2108 25.1441L40.0484 23.234L40.4834 23.1802C41.0919 23.105 41.4265 22.7559 41.4189 22.2043C41.4142 21.8623 41.2637 21.5417 40.5531 20.3608C40.08 19.5746 39.6641 18.8856 39.6288 18.8296C39.5887 18.7657 39.7114 18.726 39.9588 18.7227C40.2755 18.7185 40.4077 18.6558 40.633 18.4028C41.1684 17.8015 41.1257 17.6876 39.0971 14.3085C38.0981 12.6446 37.2128 11.2061 37.1294 11.1118C36.9128 10.8667 36.4032 10.8922 36.1551 11.1607C36.043 11.282 35.5372 12.0748 35.031 12.9227L34.1107 14.4641L32.8621 12.3839C32.1754 11.2397 31.5236 10.2045 31.4138 10.0832C31.1703 9.81451 30.6607 9.78884 30.4428 10.0342C30.3591 10.1286 29.7767 11.0652 29.1486 12.1158C28.5204 13.1664 27.9967 14.0368 27.9845 14.0499C27.9724 14.0631 27.2528 12.89 26.3852 11.443C25.5178 9.99593 24.7524 8.76882 24.6844 8.71592C24.4835 8.55978 24.2834 8.5203 24.0239 8.58564ZM26.1487 15.2582C25.4492 15.3021 25.1349 15.3711 24.7625 15.5629L24.2809 15.811L23.7374 15.5611C23.3353 15.3762 22.9649 15.297 22.3133 15.2564L21.4327 15.2015L22.8362 12.8711L24.2397 10.5407L25.6465 12.8711L27.0533 15.2015L26.1487 15.2582ZM32.1266 13.8298C33.4714 16.087 33.4799 16.1302 32.5786 16.1344C32.2751 16.1358 31.8483 16.2315 31.4946 16.3773L30.9112 16.6179L30.5183 16.4287C30.131 16.2422 28.9402 16.0008 28.8089 16.0822C28.7719 16.1051 28.747 15.9666 28.7537 15.7742C28.7626 15.5168 29.048 14.9505 29.8361 13.6266C30.4248 12.6377 30.9118 11.8271 30.9185 11.8253C30.925 11.8234 31.4687 12.7254 32.1266 13.8298ZM18.6787 13.6743C19.4619 14.9783 19.7282 15.5055 19.7282 15.7524C19.7282 16.0821 19.7266 16.0832 19.2156 16.1138C18.9337 16.1307 18.4502 16.2469 18.1411 16.3721L17.5793 16.5995L17.0184 16.3681C16.6721 16.2251 16.2566 16.1358 15.9315 16.1344C14.9957 16.1303 15.0055 16.0749 16.3307 13.8625C16.9708 12.7941 17.5247 11.9215 17.5618 11.9234C17.5988 11.9254 18.1015 12.7133 18.6787 13.6743ZM38.0417 15.215L39.2364 17.1877L38.6127 17.1913C37.9104 17.1954 37.7332 17.2336 37.0964 17.5182L36.6477 17.7188L36.254 17.5172C35.7897 17.2795 34.8514 17.1133 34.3808 17.1854L34.0477 17.2364L34.332 16.7547C36.2253 13.5462 36.6541 12.8914 36.7493 13.0645C36.8031 13.1623 37.3847 14.13 38.0417 15.215ZM13.1222 15.0432C13.8023 16.1683 14.3587 17.1212 14.3587 17.1607C14.3587 17.2002 14.2385 17.2094 14.0916 17.1812C13.7245 17.1108 12.7369 17.2816 12.2428 17.5009C11.8349 17.6819 11.8333 17.6818 11.2279 17.4365C10.791 17.2594 10.4332 17.1895 9.94819 17.1865C9.57789 17.1841 9.28745 17.1527 9.30287 17.1166C9.40675 16.8731 11.7831 12.9982 11.8287 12.9978C11.8601 12.9976 12.4423 13.918 13.1222 15.0432ZM4.3651 14.5719C4.16838 14.7271 4.10785 14.8619 4.10785 15.1445C4.10785 15.6128 4.37847 15.8774 4.85753 15.8774C5.28767 15.8774 5.57226 15.5678 5.57226 15.0998C5.57226 14.7313 5.20918 14.3688 4.84005 14.3688C4.72026 14.3688 4.50656 14.4602 4.3651 14.5719ZM23.5844 17.0137C24.1956 17.3774 24.3283 17.3774 24.9174 17.0137C25.1793 16.8521 25.4477 16.72 25.514 16.7202C25.6168 16.7205 25.9651 17.2597 27.4073 19.652L27.6179 20.0014L26.5775 20.002C25.6573 20.0026 25.4602 20.0347 24.8733 20.28L24.2097 20.5573L23.7838 20.3565C23.1041 20.0359 22.5264 19.9287 21.6849 19.9671C21.253 19.9867 20.8997 19.9937 20.8997 19.9827C20.8997 19.9599 22.4997 17.2802 22.7163 16.9402C22.8978 16.6553 22.9962 16.6636 23.5844 17.0137ZM20.1113 17.5203C20.3838 17.5834 20.6068 17.6696 20.6068 17.7117C20.6068 17.7539 20.2999 18.2984 19.9247 18.9217C19.5495 19.545 19.2154 20.1637 19.1821 20.2966C19.1368 20.4776 19.0205 20.5655 18.7177 20.6473C18.4955 20.7074 18.1521 20.8392 17.9547 20.9403C17.597 21.1234 17.5937 21.1232 17.0754 20.8878C16.7894 20.7579 16.3929 20.622 16.1945 20.5859C15.8738 20.5276 15.7877 20.4424 15.4215 19.8201C15.1948 19.4349 14.9531 19.0316 14.8845 18.9238C14.7671 18.7397 14.7835 18.7276 15.1576 18.7227C15.4789 18.7185 15.6095 18.6568 15.8358 18.4028C16.0116 18.2053 16.116 17.9792 16.116 17.7958C16.116 17.635 16.149 17.5042 16.1892 17.5052C16.2294 17.5062 16.5 17.6385 16.7906 17.7991C17.4386 18.1575 17.644 18.1621 18.2722 17.8326C18.7137 17.6009 19.1763 17.444 19.5011 17.4155C19.5641 17.41 19.8387 17.4571 20.1113 17.5203ZM30.1672 17.8036C30.8347 18.1659 31.0256 18.1637 31.6934 17.7855C31.9903 17.6173 32.2453 17.4961 32.26 17.5161C32.2748 17.5361 32.3405 17.7399 32.4061 17.9692C32.538 18.4301 32.8334 18.68 33.3517 18.7692L33.6812 18.8259L33.1725 19.6456L32.6637 20.4654L31.9792 20.6808C31.6026 20.7992 31.21 20.9437 31.1065 21.0018C30.9622 21.0828 30.8262 21.0646 30.5219 20.9237C30.3039 20.8227 29.9441 20.6949 29.7226 20.6396C29.3896 20.5565 29.3101 20.49 29.2633 20.2555C29.2322 20.0994 28.9195 19.5056 28.5686 18.9359C28.2175 18.3661 27.9191 17.8495 27.9052 17.7879C27.8643 17.6059 28.6151 17.4119 29.1492 17.4663C29.4214 17.4941 29.8717 17.6433 30.1672 17.8036ZM36.655 19.1687C36.7846 19.1687 37.0817 19.059 37.3155 18.925C37.5492 18.791 37.7894 18.6808 37.8495 18.6801C37.9395 18.6791 39.6441 21.4046 39.6441 21.5496C39.6441 21.5745 39.2158 21.6129 38.6922 21.6349C37.9372 21.6666 37.6293 21.7262 37.2034 21.923L36.6664 22.1712L36.1295 21.9281C35.7187 21.7422 35.3588 21.6714 34.5978 21.6269L33.603 21.5687L34.5002 20.082L35.3973 18.5952L35.9084 18.882C36.1894 19.0397 36.5255 19.1687 36.655 19.1687ZM11.1858 18.9264C11.6777 19.2305 11.9099 19.23 12.4831 18.9238C12.7352 18.7892 12.9867 18.679 13.0419 18.679C13.1192 18.679 14.6886 21.18 14.8267 21.5232C14.8425 21.5624 14.4252 21.6126 13.8993 21.6347C13.1311 21.6669 12.8345 21.7251 12.3912 21.9303L11.8393 22.1859L11.3173 21.9305C10.8576 21.7056 10.6719 21.6746 9.76201 21.6709L8.72873 21.6666L9.5032 20.3932C10.5766 18.6284 10.5422 18.6786 10.6755 18.682C10.7414 18.6837 10.971 18.7937 11.1858 18.9264ZM23.6178 21.8134L24.2286 22.1323L24.8828 21.7913C26.0601 21.1778 25.8702 21.0571 27.1952 23.2616C27.8336 24.3239 28.4222 25.2976 28.5031 25.4254L28.6501 25.6575L28.2162 25.5816C27.0772 25.3822 25.5981 25.5763 24.6692 26.0471L24.2896 26.2395L23.6929 25.9955C22.5395 25.5237 21.7723 25.4064 20.7182 25.5405C20.3166 25.5915 19.9682 25.6135 19.9441 25.5893C19.9086 25.5537 21.0594 23.5971 22.2333 21.6972C22.4339 21.3726 22.4844 21.344 22.7318 21.4152C22.8831 21.4588 23.2818 21.6379 23.6178 21.8134ZM20.3736 21.9115C20.4507 21.9115 20.0149 22.7234 19.3363 23.8441C18.3183 25.5254 18.1661 25.8319 18.1661 26.2005V26.6243L17.7098 26.5944L17.2535 26.5645L16.3353 25.0462C15.8304 24.2111 15.3776 23.4551 15.3291 23.3662C15.2545 23.2296 15.2953 23.2046 15.5933 23.2046C16.0206 23.2046 16.4241 22.9239 16.5514 22.5383C16.6029 22.3821 16.6556 22.2383 16.6682 22.2187C16.681 22.1991 16.8417 22.2762 17.0254 22.3902C17.4682 22.6647 17.6394 22.6524 18.2892 22.2993C18.896 21.9695 19.5314 21.8062 19.96 21.8698C20.1144 21.8927 20.3006 21.9115 20.3736 21.9115ZM29.1974 21.9198C29.4387 21.9756 29.8903 22.1508 30.201 22.3092C30.868 22.6494 30.9466 22.6556 31.4301 22.4081L31.7995 22.219L31.9216 22.5576C32.0719 22.9748 32.4041 23.2046 32.8567 23.2046C33.0459 23.2046 33.2007 23.2284 33.2007 23.2574C33.2007 23.2865 32.7512 24.0535 32.202 24.9618L31.2031 26.6135H30.762H30.3207L30.3197 26.1972C30.3188 25.8399 30.1595 25.5176 29.197 23.9266C28.58 22.9069 28.0616 22.0393 28.0449 21.9986C28.0282 21.9581 28.16 21.9068 28.3378 21.8849C28.5156 21.863 28.683 21.839 28.7098 21.8316C28.7367 21.8244 28.9561 21.864 29.1974 21.9198ZM11.1586 23.3936C11.4658 23.5483 11.7733 23.675 11.842 23.6752C11.9107 23.6755 12.2866 23.513 12.6775 23.3143C13.291 23.0023 13.4062 22.9721 13.5206 23.0934C13.6377 23.2179 15.4234 26.1436 15.7046 26.6719C15.8128 26.8751 15.8046 26.8767 14.8376 26.83C13.7996 26.7798 12.941 26.937 12.1865 27.3154C11.826 27.4963 11.8144 27.496 11.4319 27.3003C10.7456 26.9489 9.8119 26.7854 8.76798 26.8336C7.81894 26.8775 7.81514 26.8768 7.94449 26.6722C8.01596 26.559 8.54861 25.6827 9.12822 24.7246C10.3117 22.7685 10.1399 22.881 11.1586 23.3936ZM35.9558 23.3936C36.263 23.5483 36.5754 23.6748 36.6498 23.6748C36.7242 23.6748 37.0801 23.5205 37.4407 23.3319C37.8013 23.1434 38.1479 22.9896 38.2112 22.9901C38.2968 22.9908 40.4488 26.4261 40.5959 26.7969C40.6093 26.8307 40.0602 26.8593 39.3756 26.8604C38.2062 26.8623 38.0842 26.8813 37.3604 27.1737L36.59 27.4849L36.2318 27.3016C35.5209 26.9377 34.6797 26.7858 33.6274 26.8313L32.6386 26.8742L33.8143 24.9301C35.1324 22.7505 34.945 22.8849 35.9558 23.3936ZM22.4393 29.0418L22.4656 31.1195H22.122H21.7783V28.9768V26.8342L22.0956 26.8992L22.4129 26.9643L22.4393 29.0418ZM20.4116 29.0624V31.2175H20.0699H19.7282V29.1746V27.1316L20.0455 27.0295C20.2199 26.9733 20.3738 26.9228 20.3871 26.9173C20.4005 26.9119 20.4116 27.8771 20.4116 29.0624ZM26.6597 29.0134C26.6597 30.1718 26.6212 31.1195 26.5743 31.1195C26.5273 31.1195 26.3516 31.092 26.1837 31.0583L25.8787 30.9971V29.0093C25.8787 26.8825 25.867 26.9302 26.3912 26.9151L26.6597 26.9074V29.0134ZM28.8075 29.1317V31.1195H28.417H28.0265V29.0271V26.9346L28.417 27.0392L28.8075 27.1437V29.1317ZM24.5119 29.367V31.0216H24.1702H23.8285V29.327V27.6324L24.1702 27.6724L24.5119 27.7125V29.367ZM18.3614 29.6395V31.294L18.0197 31.334L17.678 31.374V29.6794V27.9849H18.0197H18.3614V29.6395ZM30.8576 29.6012V31.2175H30.4671H30.0766V29.6012V27.9849H30.4671H30.8576V29.6012ZM14.2389 29.9685L14.2122 31.7562L13.895 31.7869L13.5777 31.8177V30.0645C13.5777 29.1003 13.607 28.282 13.6428 28.2461C13.6785 28.2102 13.8333 28.1808 13.9866 28.1808H14.2654L14.2389 29.9685ZM34.8035 28.2403C34.9359 28.2912 34.958 28.5359 34.958 29.9545V31.6093H34.5675H34.177V29.8951V28.1808H34.413C34.5429 28.1808 34.7186 28.2075 34.8035 28.2403ZM16.3112 30.0095C16.3112 31.4247 16.3004 31.5113 16.124 31.5113C16.021 31.5113 15.8672 31.5381 15.7823 31.5708C15.6452 31.6236 15.6278 31.4432 15.6278 29.9637V28.2971L15.9695 28.4023L16.3112 28.5076V30.0095ZM32.9078 29.852V31.4252L32.5417 31.3948L32.1756 31.3644L32.1487 29.9344L32.1217 28.5044L32.4415 28.4016C32.6175 28.3451 32.7943 28.2942 32.8346 28.2887C32.8749 28.2833 32.9078 28.9867 32.9078 29.852ZM12.0914 32.0167C12.0229 32.0604 11.8679 32.0967 11.7472 32.0976C11.5285 32.0991 11.5275 32.092 11.5275 30.5379V28.9769L11.8448 28.9461L12.1621 28.9155L12.189 30.4265C12.2094 31.5691 12.1856 31.9568 12.0914 32.0167ZM37.0078 30.4093C37.008 31.2309 36.9697 31.9032 36.9227 31.9032C36.8758 31.9032 36.7 31.8756 36.5322 31.842L36.2271 31.7807V30.3433V28.906L36.6173 28.9107L37.0076 28.9155L37.0078 30.4093Z" />
+                      </svg>
+                    </div>
+                    <h5
+                      class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-white sm:mb-2 mt-3 sm:mt-5">
+                      Forest Hideaway
+                    </h5>
+                    <p class="text-body2 text-white">
+                      Enjoy a serene treehouse escape surrounded by lush
+                      forest views, complete with upscale amenities.
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div
+              class="destination-item w-full sm:w-[50%] xl:w-[25%] flex flex-col justify-end relative z-[3] destination-icon-wrapper group">
+              <a href="destinationDetail.html" data-cursor-text="View">
+                <div data-index="2"
+                  class="destination-item-inner pt-[100px] sm:pt-[300px] xl:pt-[425px] sm:border-r border-b xl:border-b-0 border-[#FFFFFF66]">
+                  <div class="p-4 sm:p-5">
+                    <div
+                      class="destination-icon size-[60px] sm:size-[70px] flex justify-center items-center rounded-full">
+                      <svg class="relative z-[2]" width="38" height="38" viewBox="0 0 38 38" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                          class="fill-secondary-white group-hover:fill-primary-dark transition-all duration-500 ease-linear"
+                          fill-rule="evenodd" clip-rule="evenodd"
+                          d="M14.0321 2.95226C11.4485 4.57436 9.27808 5.95966 9.20904 6.03056C9.13999 6.10156 7.37097 9.16263 5.27788 12.833C3.1848 16.5034 1.44951 19.544 1.42169 19.5899C1.39377 19.6357 1.29339 19.5215 1.19847 19.336C0.959351 18.8686 0.62808 18.6611 0.334891 18.795C-0.0934314 18.9906 -0.0487874 19.2466 0.662649 20.6757C1.02775 21.409 1.39082 22.0819 1.46947 22.1712C1.68705 22.4179 2.10466 22.3787 2.29053 22.0942C2.44082 21.8641 2.43713 21.8349 2.19441 21.3386L1.94189 20.8222L4.78994 15.839C6.35645 13.0983 7.64623 10.8639 7.65612 10.8738C7.66601 10.8837 7.32078 12.0584 6.88885 13.4844C4.21974 22.2972 4.3375 21.873 4.49426 22.1128L4.63836 22.3334H18.9608H33.2833L33.4336 22.1033C33.5785 21.8815 33.5252 21.6795 31.9524 16.4848C31.055 13.5211 30.3347 11.0824 30.3517 11.0654C30.3687 11.0483 31.6579 13.2698 33.2166 16.0021L36.0506 20.9697L35.8707 21.3235C35.5376 21.9781 35.6882 22.373 36.2495 22.3165C36.5265 22.2887 36.5839 22.2089 37.2707 20.8967C37.671 20.1321 37.9992 19.3927 38 19.2537C38.001 19.0843 37.924 18.9501 37.7666 18.8466C37.4357 18.6293 37.1293 18.7914 36.8735 19.3192C36.762 19.5496 36.6477 19.7374 36.6197 19.7365C36.5917 19.7355 34.8011 16.64 32.6405 12.8576L28.7122 5.98033L23.9521 2.98877C20.9319 1.09065 19.1074 -0.00175892 18.9608 2.12593e-06C18.821 0.00176317 16.8755 1.16711 14.0321 2.95226ZM18.2206 2.78236C17.9882 4.3737 17.4365 6.56824 16.8824 8.106C14.9247 13.5385 11.2812 17.8879 6.56119 20.4272L5.76148 20.8574L5.89328 20.4136C5.96575 20.1695 6.92869 16.9901 8.03314 13.3481L10.0413 6.72627L14.2006 4.11112C16.4883 2.67281 18.3695 1.50523 18.3813 1.51645C18.3929 1.52775 18.3206 2.09741 18.2206 2.78236ZM23.8134 4.16181C25.9485 5.50076 27.7459 6.64405 27.8077 6.70235C27.8694 6.76065 28.859 9.9157 30.0067 13.7135C31.1544 17.5114 32.1113 20.6709 32.1331 20.7346C32.1829 20.8807 31.4717 20.5219 30.3797 19.85C27.7176 18.2123 25.3422 15.8822 23.557 13.1574C22.8226 12.0366 21.6235 9.6344 21.1358 8.30741C20.4563 6.45859 19.9321 4.34431 19.6661 2.38121L19.5436 1.47613L19.7374 1.60172C19.8441 1.67077 21.6783 2.82286 23.8134 4.16181ZM18.4062 14.1306V21.3138H12.7926H7.1789L7.77822 20.9621C9.48032 19.9632 10.8734 18.8761 12.3058 17.4288C14.1797 15.5355 15.3937 13.811 16.651 11.2573C17.395 9.74581 18.3138 7.44218 18.3138 7.08793C18.3138 7.01063 18.3346 6.94742 18.36 6.94742C18.3854 6.94742 18.4062 10.1799 18.4062 14.1306ZM20.8538 10.4025C22.8054 14.8346 26.122 18.6048 30.1434 20.9625L30.7427 21.3138H25.1291H19.5154L19.5201 14.1075L19.5248 6.90107L19.9693 8.15234C20.2139 8.84054 20.6118 9.85314 20.8538 10.4025ZM0.218059 26.1852C-0.143436 26.439 -0.0560893 26.82 0.484721 27.3482C1.98533 28.8139 4.36726 29.0015 6.13545 27.7933L6.66637 27.4306L7.1105 27.7505C8.69411 28.8914 10.9604 28.8719 12.4159 27.7048C12.6036 27.5542 12.7828 27.4311 12.8142 27.4311C12.8456 27.4311 13.0247 27.5542 13.2125 27.7048C14.0572 28.3821 15.4416 28.737 16.5108 28.5503C17.3406 28.4054 17.7971 28.2262 18.4158 27.8027L18.9556 27.4333L19.4753 27.7983C20.3938 28.4435 21.5935 28.7213 22.6972 28.5445C23.4631 28.4218 24.1225 28.1509 24.664 27.7364C24.8834 27.5685 25.0829 27.4311 25.1074 27.4311C25.1319 27.4311 25.3315 27.5685 25.5508 27.7364C27.0106 28.8537 29.1999 28.8798 30.7396 27.7983L31.2592 27.4333L31.7881 27.7947C33.5641 29.0081 35.9001 28.8171 37.4447 27.332C37.9776 26.8196 38.0638 26.4381 37.7036 26.1852C37.3937 25.9675 37.2927 26.0013 36.7697 26.4972C36.5051 26.7482 36.0604 27.0714 35.7817 27.2156C35.3248 27.4516 35.1836 27.4775 34.3505 27.4775C33.5306 27.4775 33.3687 27.4489 32.9178 27.2252C32.6382 27.0865 32.1927 26.7633 31.9278 26.5069C31.6628 26.2506 31.3655 26.0408 31.267 26.0408C31.1685 26.0408 30.8709 26.2539 30.6057 26.5143C30.3405 26.7747 29.8891 27.0979 29.6027 27.2326C29.1478 27.4465 28.9649 27.4774 28.1576 27.4765C27.3282 27.4756 27.1834 27.4492 26.7464 27.2192C26.4785 27.0782 26.031 26.7555 25.7518 26.5019C25.4725 26.2483 25.1838 26.0408 25.1099 26.0408C25.0362 26.0408 24.7244 26.2658 24.4172 26.5407C23.5455 27.3207 23.1605 27.4731 22.0572 27.4755C21.2283 27.4773 21.0782 27.4505 20.6025 27.2163C20.3107 27.0726 19.8807 26.7633 19.6469 26.5288C19.3425 26.2235 19.1478 26.1027 18.9608 26.1027C18.7738 26.1027 18.5792 26.2235 18.2747 26.5288C18.0409 26.7633 17.611 27.0726 17.3192 27.2163C16.8434 27.4505 16.6933 27.4773 15.8644 27.4755C14.7611 27.4731 14.3762 27.3207 13.5045 26.5407C13.1972 26.2658 12.8855 26.0408 12.8117 26.0408C12.7378 26.0408 12.4491 26.2483 12.1699 26.5019C11.8906 26.7555 11.4431 27.0782 11.1752 27.2192C10.7382 27.4492 10.5935 27.4756 9.76399 27.4765C8.95781 27.4774 8.77351 27.4464 8.32152 27.2338C8.03656 27.0999 7.6013 26.796 7.35424 26.5586C6.69576 25.9259 6.61119 25.9274 5.88866 26.5841C5.1202 27.2824 4.52605 27.5238 3.57587 27.5238C2.63687 27.5238 2.00659 27.2683 1.25023 26.5809C0.923303 26.2839 0.603586 26.0408 0.539717 26.0408C0.475755 26.0408 0.331009 26.1058 0.218059 26.1852ZM0.157794 30.9135C-0.38126 31.4541 0.759886 32.6416 2.25837 33.0992C2.77237 33.2562 3.05807 33.2837 3.82968 33.2504C4.86638 33.2055 5.55046 32.9717 6.22308 32.432C6.4108 32.2813 6.594 32.1582 6.63032 32.1582C6.66665 32.1582 6.8357 32.2648 7.00596 32.395C7.17631 32.5252 7.59613 32.7651 7.93904 32.9279C8.53762 33.2123 8.60824 33.224 9.71777 33.2222C11.0409 33.2201 11.5406 33.0747 12.352 32.4561L12.8142 32.1038L13.2763 32.456C14.0882 33.0748 14.5876 33.2201 15.9106 33.2222C16.9755 33.2239 17.1078 33.2044 17.5999 32.9732C17.8935 32.8352 18.3184 32.5893 18.5441 32.4268L18.9544 32.1313L19.2816 32.3815C19.4616 32.5192 19.8894 32.7651 20.2323 32.9279C20.8309 33.2123 20.9015 33.224 22.011 33.2222C23.3342 33.2201 23.8338 33.0747 24.6453 32.4561L25.1074 32.1038L25.5696 32.456C26.3814 33.0748 26.8808 33.2201 28.2038 33.2222C29.3134 33.224 29.384 33.2123 29.9826 32.9279C30.3255 32.7651 30.7533 32.5192 30.9332 32.3815L31.2604 32.1313L31.6708 32.4269C32.4781 33.0082 33.0587 33.2057 34.0919 33.2504C35.5571 33.3137 36.5749 32.9325 37.5162 31.968C37.9405 31.5332 38.0246 31.175 37.7638 30.9135C37.517 30.6661 37.2532 30.7492 36.7397 31.2363C36.468 31.494 36.0065 31.8172 35.7141 31.9545C35.2602 32.1678 35.0606 32.2044 34.3505 32.2044C33.3386 32.2045 32.7647 31.9736 31.9597 31.2426C31.6722 30.9815 31.3526 30.7679 31.2495 30.7679C31.1464 30.7679 30.8453 30.9775 30.5803 31.2338C30.3154 31.49 29.8699 31.8131 29.5903 31.9518C29.1453 32.1723 28.9726 32.2038 28.2038 32.2041C27.1395 32.2046 26.5971 31.9897 25.7877 31.2465C25.501 30.9833 25.193 30.7679 25.1034 30.7679C25.0138 30.7679 24.7181 30.9786 24.4465 31.2363C24.1748 31.494 23.7133 31.8172 23.4209 31.9546C22.9603 32.171 22.7715 32.2045 22.011 32.2045C21.2285 32.2045 21.0777 32.176 20.626 31.9426C20.3473 31.7984 19.9026 31.4753 19.638 31.2243C19.3729 30.9728 19.0688 30.7679 18.9608 30.7679C18.8529 30.7679 18.5488 30.9728 18.2837 31.2243C18.019 31.4753 17.5744 31.7984 17.2956 31.9426C16.8439 32.176 16.6931 32.2045 15.9106 32.2045C15.1501 32.2045 14.9613 32.171 14.5008 31.9546C14.2083 31.8172 13.7468 31.494 13.4752 31.2363C13.2035 30.9786 12.9078 30.7679 12.8183 30.7679C12.7286 30.7679 12.4206 30.9833 12.1339 31.2465C11.3245 31.9897 10.7821 32.2046 9.71777 32.2041C8.94607 32.2038 8.77646 32.1726 8.31792 31.9471C8.03092 31.806 7.58245 31.4828 7.32133 31.2292C7.06022 30.9755 6.76509 30.7679 6.66563 30.7679C6.56608 30.7679 6.24942 30.9815 5.96196 31.2426C5.15689 31.9736 4.58299 32.2045 3.57116 32.2044C2.86101 32.2044 2.66146 32.1678 2.20753 31.9545C1.91508 31.8172 1.45358 31.494 1.18192 31.2363C0.66838 30.7492 0.404583 30.6661 0.157794 30.9135ZM0.123503 35.6061C0.0624988 35.6673 0.0125863 35.8505 0.0125863 36.0132C0.0125863 36.2556 0.112134 36.4014 0.563102 36.8202C1.51957 37.7082 2.52309 38.0559 3.89059 37.9732C4.82738 37.9165 5.51007 37.6783 6.15921 37.1818L6.62136 36.8282L7.19979 37.2239C8.79735 38.3169 10.9944 38.2492 12.5013 37.0603L12.8355 36.7967L13.0052 36.9847C13.0986 37.0882 13.5179 37.3431 13.9369 37.5514C14.6225 37.892 14.7853 37.9346 15.559 37.9751C16.8393 38.0422 17.9461 37.7018 18.6874 37.013L18.9225 36.7946L19.4047 37.158C19.6698 37.3578 20.1256 37.6134 20.4175 37.7259C21.0793 37.9812 22.2952 38.066 23.0159 37.9072C23.589 37.781 24.6787 37.248 24.9275 36.9725C25.0824 36.8007 25.0938 36.8028 25.4203 37.0603C26.9272 38.2492 29.1243 38.3169 30.7218 37.2239L31.3003 36.8282L31.7624 37.1818C32.4116 37.6783 33.0942 37.9165 34.031 37.9732C35.3985 38.0559 36.4021 37.7082 37.3585 36.8202C37.8204 36.3914 37.909 36.259 37.909 35.9979C37.909 35.6791 37.7213 35.4949 37.3966 35.4949C37.3114 35.4949 37.0071 35.7102 36.7204 35.9732C35.937 36.6921 35.3691 36.9201 34.3505 36.9248C33.6373 36.9281 33.4427 36.8932 32.9868 36.6802C32.6944 36.5435 32.2329 36.221 31.9612 35.9633C31.6615 35.679 31.3835 35.4949 31.2541 35.4949C31.1246 35.4949 30.8466 35.679 30.5469 35.9633C29.0978 37.3376 27.1049 37.2912 25.6823 35.8503C25.2363 35.3986 24.9751 35.3911 24.5867 35.819C24.1755 36.2722 23.5396 36.6571 22.8958 36.8426C21.7745 37.1658 20.598 36.8453 19.668 35.9633C19.3682 35.679 19.0902 35.4949 18.9608 35.4949C18.8314 35.4949 18.5534 35.679 18.2536 35.9633C16.8048 37.3374 14.7333 37.2791 13.3276 35.8245C12.9121 35.3946 12.667 35.4016 12.2224 35.8565C10.8186 37.2925 8.82268 37.3365 7.37476 35.9633C7.07501 35.679 6.79698 35.4949 6.66757 35.4949C6.53817 35.4949 6.26014 35.679 5.96039 35.9633C5.68874 36.221 5.22723 36.5435 4.93478 36.6802C4.48196 36.8918 4.27954 36.9286 3.57116 36.9286C2.55618 36.9286 1.9954 36.7026 1.20124 35.9735C0.675404 35.4908 0.349403 35.3796 0.123503 35.6061Z" />
+                      </svg>
+                    </div>
+                    <h5
+                      class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-white sm:mb-2 mt-3 sm:mt-5">
+                      Lakeside Dome
+                    </h5>
+                    <p class="text-body2 text-white">
+                      Transparent dome offering 360° views of Premiume
+                      pristine lake and surrounding mountains.
+                    </p>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div
+              class="destination-item w-full sm:w-[50%] xl:w-[25%] flex flex-col justify-end relative z-[3] destination-icon-wrapper group">
+              <a href="destinationDetail.html" data-cursor-text="View">
+                <div data-index="3"
+                  class="destination-item-inner pt-[100px] sm:pt-[300px] xl:pt-[425px] border-b sm:border-b-0 sm:border-r border-[#FFFFFF66]">
+                  <div class="p-4 sm:p-5">
+                    <div class="">
+                      <div
+                        class="destination-icon size-[60px] sm:size-[70px] flex justify-center items-center rounded-full">
+                        <svg class="relative z-[2]" width="38" height="38" viewBox="0 0 38 38" fill="none"
+                          xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M17.9854 0.125841C17.2076 0.414211 16.6494 0.924351 16.2698 1.69398C16.086 2.06647 16.0684 2.17724 16.0684 2.95615C16.0684 3.75065 16.0835 3.84093 16.2867 4.25545C16.5655 4.82439 17.1333 5.39244 17.7012 5.67064C18.1154 5.87363 18.2062 5.88885 19 5.88885C19.7942 5.88885 19.8845 5.8737 20.2988 5.67042C20.8671 5.3917 21.4347 4.82394 21.7133 4.25545C21.9165 3.84093 21.9316 3.75065 21.9316 2.95615C21.9316 2.16165 21.9165 2.07137 21.7133 1.65686C21.4346 1.08814 20.8667 0.520159 20.2998 0.243075C19.9136 0.0543429 19.758 0.0231598 19.1123 0.00467268C18.5245 -0.0120325 18.2889 0.0132851 17.9854 0.125841ZM19.6524 1.68611C20.1497 1.94003 20.4102 2.37652 20.4102 2.95615C20.4102 3.78347 19.827 4.36682 19 4.36682C18.1733 4.36682 17.5898 3.78347 17.5898 2.95689C17.5898 2.1301 18.1595 1.55469 18.9844 1.54846C19.2284 1.5466 19.4812 1.59872 19.6524 1.68611ZM9.00927 6.06956C8.76612 6.17321 8.53501 6.51592 8.53627 6.77125C8.53686 6.89844 8.76917 7.63606 9.05239 8.41037C9.33568 9.18468 9.5593 9.82638 9.54935 9.83633C9.53941 9.84628 9.0483 9.73409 8.45804 9.58709C6.7329 9.15728 5.95056 9.2195 4.98735 9.86291C3.9327 10.5675 3.43514 11.8832 3.72029 13.2135C3.83614 13.7537 4.10853 14.0187 4.5479 14.0187C5.1231 14.0187 5.45062 13.5547 5.27925 12.9825C5.00516 12.0672 5.53316 11.1221 6.44026 10.9044C6.78827 10.8209 6.90108 10.8347 7.95402 11.0894C8.57984 11.2408 9.13098 11.3855 9.17878 11.4109C9.23296 11.4398 9.00578 11.7453 8.57627 12.2209C7.54129 13.3671 7.19922 14.17 7.19922 15.4528C7.19922 16.263 7.36562 16.9542 7.62709 17.2298C7.89784 17.5153 8.42732 17.5216 8.70616 17.2427C8.94885 16.9999 8.9732 16.8354 8.84814 16.2832C8.69851 15.6225 8.75714 14.8137 8.99131 14.3092C9.1583 13.9495 10.4474 12.4174 10.5211 12.4911C10.5342 12.5043 11.1058 14.0514 11.7911 15.9292L13.0372 19.3433L12.3634 19.7925C11.4977 20.3695 10.6784 21.0825 10.0554 21.8012C9.51514 22.4243 8.71773 23.5839 8.4576 24.1245L8.29276 24.4671L7.31923 24.5103C5.91241 24.5729 4.55377 24.8963 2.89705 25.5633C1.82496 25.9949 0.391801 26.7145 0.177234 26.929L0 27.1062V32.3573V37.6085L0.195641 37.8043L0.391355 38H8.20117H16.011L16.2067 37.8043C16.4856 37.5253 16.4856 36.9898 16.2067 36.7108L16.011 36.5151H8.74772H1.48438V33.6938C1.48438 32.142 1.49944 30.8724 1.51777 30.8724C1.53618 30.8724 1.87855 30.9913 2.27852 31.1367C3.39462 31.5421 5.12451 32.0261 6.23438 32.2436C6.92773 32.3794 7.43063 32.528 7.86719 32.7263C10.1994 33.7855 12.6179 34.5086 14.7255 34.7769C16.1595 34.9596 18.4905 34.8912 19.7051 34.631C21.6394 34.2166 23.1545 33.5815 25.0117 32.4068C26.0593 31.7442 26.8705 31.1339 28.7227 29.6147C31.278 27.5188 32.1884 26.8865 33.25 26.4704C34.1288 26.1259 34.2148 26.1294 34.7881 26.5344C35.0647 26.7298 35.5665 27.1063 35.9033 27.371L36.5156 27.8524V32.1837V36.5151H29.2523H21.989L21.7933 36.7108C21.5144 36.9898 21.5144 37.5253 21.7933 37.8043L21.989 38H29.7988H37.6086L37.8044 37.8043L38 37.6085V32.3545V27.1003L37.6475 26.7657C36.6277 25.7978 34.6825 24.4647 33.2129 23.7268C31.5816 22.9076 29.5561 22.2635 28.5959 22.2586C28.3389 22.2572 28.2757 22.2112 27.8691 21.7295C27.3527 21.1176 26.2446 20.1677 25.4865 19.6867L24.9593 19.3523L26.2086 15.9322C26.8957 14.0512 27.468 12.502 27.4803 12.4896C27.553 12.417 28.8436 13.9536 29.0087 14.3092C29.2429 14.8137 29.3015 15.6225 29.1519 16.2832C29.0268 16.8354 29.0511 16.9999 29.2938 17.2427C29.5727 17.5216 30.1022 17.5153 30.3729 17.2298C30.6344 16.9542 30.8008 16.263 30.8008 15.4528C30.8008 14.17 30.4587 13.3671 29.4237 12.2209C28.9942 11.7453 28.767 11.4398 28.8212 11.4109C28.869 11.3855 29.4202 11.2408 30.046 11.0894C31.0989 10.8347 31.2117 10.8209 31.5597 10.9044C32.4668 11.1221 32.9948 12.0672 32.7207 12.9825C32.5494 13.5547 32.8769 14.0187 33.4521 14.0187C33.8915 14.0187 34.1639 13.7537 34.2797 13.2135C34.5649 11.8832 34.0673 10.5675 33.0126 9.86291C32.0467 9.21764 31.2603 9.15565 29.5448 9.58939C28.9561 9.73825 28.465 9.85066 28.4535 9.83915C28.442 9.82764 28.6643 9.18468 28.9476 8.41037C29.2308 7.63606 29.4631 6.8945 29.4637 6.76242C29.4645 6.60093 29.3939 6.44287 29.2483 6.27982C29.0637 6.07312 28.9818 6.03734 28.6933 6.03734C28.1816 6.03734 28.0689 6.20209 27.4999 7.7821C27.2278 8.53755 26.9811 9.18044 26.9516 9.21074C26.9222 9.24103 26.6349 8.90692 26.3131 8.46828C25.6168 7.51868 25.1556 7.02124 24.751 6.78358C23.9067 6.28747 22.6909 6.2326 21.7987 6.65023C21.1926 6.934 20.5959 7.50658 20.3139 8.07508C20.0496 8.60779 20.0538 8.90106 20.3299 9.21014C20.5144 9.41677 20.5964 9.45263 20.8844 9.45263C21.2773 9.45263 21.4403 9.32307 21.7386 8.7741C22.1247 8.06342 22.9572 7.74929 23.7012 8.0335C24.0919 8.18281 24.2977 8.39753 25.1055 9.49844L25.7384 10.3609L24.9483 10.4502C23.3791 10.6274 22.571 10.9659 21.7404 11.7937C21.1676 12.3647 20.707 13.1978 20.707 13.6632C20.707 14.0804 21.0228 14.3899 21.4484 14.3899C21.8922 14.3899 22.0193 14.292 22.2733 13.7542C22.558 13.1513 23.0659 12.6249 23.628 12.3501C23.9617 12.1868 24.2758 12.1116 24.9821 12.0259C25.4878 11.9646 25.9167 11.9295 25.9351 11.9479C25.9613 11.9742 23.6287 18.5108 23.5579 18.6092C23.5483 18.6226 23.1784 18.5173 22.736 18.3751C21.2588 17.9003 20.8526 17.8424 19 17.8424C17.1474 17.8424 16.7412 17.9003 15.264 18.3751C14.8216 18.5173 14.4516 18.6226 14.4419 18.6092C14.4321 18.5958 13.9033 17.1482 13.2669 15.3923C12.6304 13.6364 12.0867 12.1413 12.0586 12.0698C12.0161 11.9617 12.0493 11.9399 12.2567 11.9403C12.8396 11.9413 14.006 12.1716 14.3984 12.3633C14.9355 12.6255 15.4462 13.1602 15.7267 13.7542C15.9807 14.292 16.1078 14.3899 16.5516 14.3899C16.9772 14.3899 17.293 14.0804 17.293 13.6632C17.293 12.8807 16.2726 11.5696 15.2451 11.0317C14.5961 10.6919 14.1442 10.5711 13.0845 10.4541L12.26 10.363L12.8937 9.49948C13.7023 8.39745 13.9081 8.18281 14.2988 8.0335C15.0487 7.74706 15.8455 8.04909 16.255 8.77499C16.569 9.33161 16.7238 9.45263 17.1213 9.45263C17.4028 9.45263 17.4867 9.41558 17.6701 9.21014C17.9439 8.90366 17.9505 8.60757 17.6952 8.09512C17.3864 7.4751 16.9093 7.00401 16.2705 6.68817C15.7184 6.41517 15.6855 6.40864 14.8847 6.41064C13.4796 6.41428 12.9656 6.73717 11.765 8.37005C11.4018 8.86416 11.0798 9.24303 11.0496 9.21207C11.0194 9.18104 10.7722 8.53755 10.5001 7.7821C10.2216 7.00876 9.93381 6.33454 9.84155 6.23921C9.65905 6.0507 9.24936 5.96718 9.00927 6.06956ZM20.6875 19.4818C21.4757 19.6029 22.5632 19.9352 23.3604 20.2985C24.0976 20.6347 25.2377 21.3903 25.815 21.9253L26.2843 22.3603L25.5552 22.5654C23.2054 23.2264 20.942 24.6136 18.3093 27.0063C17.7958 27.473 17.3303 27.8803 17.2748 27.9113C17.1571 27.9772 15.8101 27.316 14.8066 26.6996C13.488 25.8897 12.1926 25.3117 10.7778 24.9021L9.94034 24.6597L10.3785 23.9981C11.193 22.7684 12.0878 21.874 13.3217 21.056C15.5154 19.6018 18.0052 19.0697 20.6875 19.4818ZM29.2773 23.9437C30.0078 24.0853 31.1761 24.487 31.8616 24.8323L32.377 25.0921L31.6817 25.477C30.6939 26.0238 30.0451 26.4897 28.4913 27.767C26.4836 29.4177 25.7656 29.9874 25.0643 30.486C20.9966 33.378 17.2703 34.0314 12.36 32.7138L11.7689 32.5552L12.7543 32.2414C15.0169 31.521 17.1565 30.2123 19.3711 28.1943C20.6569 27.0227 21.281 26.5266 22.3611 25.8177C25.0209 24.072 27.0722 23.5162 29.2773 23.9437ZM9.27734 26.1689C10.7156 26.4064 12.4213 27.0873 14.046 28.0726C14.546 28.3758 15.1364 28.7158 15.358 28.8281L15.7609 29.0323L15.2467 29.3596C14.0692 30.1093 12.5698 30.741 11.3926 30.9835C9.38363 31.3974 5.74475 30.779 2.20801 29.4226L1.48438 29.1452V28.5351V27.925L2.20801 27.5855C4.15454 26.6724 5.81882 26.1652 7.23633 26.0532C7.96404 25.9958 8.36712 26.0186 9.27734 26.1689ZM18.4535 36.7108C18.2972 36.8671 18.2578 36.9773 18.2578 37.2575C18.2578 37.5377 18.2972 37.648 18.4535 37.8043C18.6097 37.9606 18.7199 38 19 38C19.2801 38 19.3903 37.9606 19.5465 37.8043C19.7028 37.648 19.7422 37.5377 19.7422 37.2575C19.7422 36.9773 19.7028 36.8671 19.5465 36.7108C19.3903 36.5545 19.2801 36.5151 19 36.5151C18.7199 36.5151 18.6097 36.5545 18.4535 36.7108Z"
+                            class="fill-secondary-white group-hover:fill-primary-dark transition-all duration-500 ease-linear" />
+                        </svg>
+                      </div>
+                      <h5
+                        class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-white sm:mb-2 mt-3 sm:mt-5">
+                        Desert Oasis
+                      </h5>
+                      <p class="text-body2 text-white">
+                        Luxury desert camping with incredible stargazing and
+                        sunrise experiences With Family.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <div
+              class="destination-item w-full sm:w-[50%] xl:w-[25%] flex flex-col justify-end relative z-[3] destination-icon-wrapper group">
+              <a href="destinationDetail.html" data-cursor-text="View">
+                <div data-index="4"
+                  class="destination-item-inner pt-[100px] sm:pt-[300px] xl:pt-[425px] sm:border-r border-[#FFFFFF66]">
+                  <div class="p-4 sm:p-5">
+                    <div class="">
+                      <div
+                        class="destination-icon size-[60px] sm:size-[70px] flex justify-center items-center rounded-full">
+                        <svg class="relative z-[2]" width="37" height="38" viewBox="0 0 37 38" fill="none"
+                          xmlns="http://www.w3.org/2000/svg">
+                          <path fill-rule="evenodd" clip-rule="evenodd"
+                            d="M9.45227 0.0927692C9.3894 0.143829 8.28641 1.80529 7.00131 3.78498C5.06177 6.77267 4.66048 7.43489 4.6401 7.68129C4.59804 8.189 4.7141 8.26907 5.55419 8.31212L6.27873 8.34923L4.87374 10.2727C3.64891 11.9497 3.46875 12.231 3.46875 12.4665C3.46875 13.0007 3.5176 13.0203 4.95171 13.0619L6.2298 13.099L4.27119 15.613C2.50509 17.8798 2.3125 18.1539 2.3125 18.4004C2.3125 18.9378 2.36106 18.9574 3.7873 18.9991L5.05737 19.0362L3.11739 21.5292C2.05046 22.9003 1.16153 24.1081 1.14194 24.2132C1.09764 24.4511 1.24413 24.8239 1.40708 24.8881C1.47436 24.9147 2.81128 24.9364 4.378 24.9364C7.13023 24.9364 7.23148 24.9313 7.37109 24.7879C7.54316 24.6112 7.56607 24.145 7.41315 23.9301C7.31675 23.7946 7.18284 23.7838 5.16591 23.7489L3.02114 23.7118L4.85285 21.3565L6.68457 19.0012L8.979 19.0002C11.1764 18.9992 11.2796 18.9928 11.418 18.8507C11.5901 18.6739 11.6129 18.2078 11.46 17.9928C11.3615 17.8545 11.2155 17.8473 7.76747 17.8117L4.17753 17.7746L6.00918 15.4193L7.84082 13.064L9.55713 13.0629C11.1763 13.062 11.2816 13.0535 11.418 12.9135C11.5901 12.7367 11.6129 12.2705 11.46 12.0556C11.362 11.918 11.221 11.9099 8.32095 11.8745L5.2845 11.8373L6.68912 9.91383C7.91352 8.23701 8.09375 7.95559 8.09375 7.7201C8.09375 7.23162 7.98781 7.1666 7.12416 7.12467L6.35923 7.08757L8.07561 4.43637C9.01962 2.97819 9.80825 1.78518 9.82812 1.78518C9.848 1.78518 10.6366 2.97819 11.5806 4.43637L13.297 7.08757L12.5321 7.12467C11.6684 7.1666 11.5625 7.23162 11.5625 7.7201C11.5625 7.95663 11.7608 8.26225 13.1547 10.1736C14.0304 11.3744 14.8009 12.3986 14.8668 12.4496C15.0684 12.6057 15.4922 12.564 15.6691 12.3707C16.0059 12.0024 15.9303 11.8361 14.6 10.0191L13.3775 8.34923L14.1021 8.31212C14.9421 8.26907 15.0582 8.189 15.0161 7.68129C14.9958 7.43489 14.5945 6.77267 12.6549 3.78498C11.3698 1.80529 10.2668 0.143755 10.204 0.0927692C10.141 0.041709 9.97193 0 9.82812 0C9.68432 0 9.51521 0.0417832 9.45227 0.0927692ZM26.8358 2.43167C26.79 2.46165 25.6762 3.86796 24.3607 5.5568C22.1454 8.40073 21.9688 8.64869 21.9688 8.91504C21.9688 9.37392 22.1465 9.49956 22.7956 9.49956H23.3334L22.2536 10.5873C21.2506 11.5976 21.1738 11.6943 21.1738 11.9473C21.1738 12.3095 21.4105 12.5424 21.7785 12.5424C22.0794 12.5424 22.0994 12.5249 24.2993 10.345C25.387 9.26712 25.4375 9.20419 25.4375 8.92722C25.4375 8.42678 25.3311 8.35442 24.5327 8.31212L23.8325 8.27501L25.4841 6.1451C26.3925 4.97369 27.152 4.01527 27.1719 4.01527C27.1917 4.01527 27.9513 4.97369 28.8596 6.1451L30.5113 8.27501L29.8111 8.31212C29.0107 8.35457 28.9062 8.42634 28.9062 8.9339C28.9062 9.21888 28.956 9.28189 30.1864 10.5525L31.4664 11.8745H28.5965C25.8229 11.8745 25.7217 11.8794 25.582 12.0229C25.4857 12.1218 25.4375 12.2702 25.4375 12.4682C25.4375 12.6661 25.4857 12.8145 25.582 12.9135C25.7184 13.0535 25.8237 13.062 27.4429 13.0629L29.1592 13.064L30.9908 15.4193L32.8225 17.7746L29.2325 17.8117C25.7845 17.8473 25.6385 17.8545 25.54 17.9928C25.3871 18.2078 25.4099 18.6739 25.582 18.8507C25.7204 18.9928 25.8236 18.9992 28.021 19.0002L30.3154 19.0012L32.1471 21.3565L33.9789 23.7118L31.8341 23.7489C29.8172 23.7838 29.6833 23.7946 29.5868 23.9301C29.4339 24.145 29.4568 24.6112 29.6289 24.7879C29.7686 24.9314 29.8698 24.9364 32.6641 24.9364C35.4584 24.9364 35.5595 24.9314 35.6992 24.7879C35.794 24.6906 35.8438 24.5406 35.8438 24.3518C35.8438 24.0867 35.6905 23.8675 33.8851 21.5502L31.9264 19.0362L33.2045 18.9991C34.6399 18.9574 34.6875 18.9383 34.6875 18.4004C34.6875 18.1539 34.4949 17.8798 32.7288 15.613L30.7702 13.099L32.0483 13.0619C33.4923 13.02 33.5312 13.0036 33.5312 12.4401C33.5312 12.1551 33.4815 12.0921 32.2511 10.8216L30.9711 9.49956H31.5285C32.199 9.49956 32.375 9.378 32.375 8.91504C32.375 8.64869 32.1984 8.40073 29.9831 5.5568C28.6676 3.86796 27.5537 2.46165 27.508 2.43167C27.4622 2.40168 27.311 2.37719 27.1719 2.37719C27.0328 2.37719 26.8815 2.40168 26.8358 2.43167ZM18.1226 10.7798C18.0588 10.8308 13.9551 16.7809 9.00336 24.0022C0.83315 35.917 0 37.1583 0 37.4166C0 37.801 0.197285 37.9983 0.581594 37.9983C0.798318 37.9983 0.915316 37.9519 1.03325 37.8196C1.12077 37.7214 2.00537 36.4886 2.99902 35.08C3.99268 33.6715 4.82474 32.5412 4.84808 32.5684C4.87135 32.5955 5.07615 33.6863 5.30321 34.9925C5.76102 37.627 5.80654 37.8188 5.99906 37.9246C6.0839 37.9712 7.924 37.9983 11.0157 37.9983C15.7554 37.9983 15.9026 37.994 16.0389 37.854C16.2074 37.6809 16.1849 37.8063 16.5869 34.8117C16.9571 32.0546 16.9699 31.8255 16.7656 31.6157C16.5241 31.3677 15.9648 31.4238 15.8151 31.7111C15.7715 31.7947 15.6168 32.7466 15.4713 33.8264L15.2066 35.7896L14.0274 34.1756L12.8482 32.5615L14.9695 27.0116C16.1362 23.9591 17.1012 21.472 17.1137 21.4846C17.1264 21.4973 16.8837 23.3805 16.5746 25.6696L16.0125 29.8315L16.162 30.0371C16.289 30.2118 16.3636 30.2428 16.6572 30.2428C16.9434 30.2428 17.0252 30.2108 17.1321 30.0572C17.2322 29.9135 17.3961 28.8653 17.8604 25.4002C18.1901 22.9409 18.478 20.9287 18.5003 20.9287C18.5226 20.9287 19.0385 24.6274 19.6466 29.1481C20.2548 33.6688 20.7847 37.4762 20.8244 37.6092C20.864 37.7421 20.9567 37.8841 21.0303 37.9246C21.2131 38.0251 30.8181 38.0251 31.0009 37.9246C31.1935 37.8188 31.239 37.627 31.6968 34.9925C31.9238 33.6863 32.1286 32.5955 32.1519 32.5684C32.1753 32.5412 33.0073 33.6715 34.001 35.08C34.9946 36.4886 35.8792 37.7214 35.9667 37.8196C36.0847 37.9519 36.2017 37.9983 36.4184 37.9983C36.8027 37.9983 37 37.801 37 37.4166C37 37.1583 36.1668 35.917 27.9966 24.0022C23.0449 16.7809 18.9412 10.8308 18.8774 10.7798C18.8136 10.7288 18.6438 10.687 18.5 10.687C18.3562 10.687 18.1864 10.7288 18.1226 10.7798ZM24.8582 21.7709C29.6383 28.8151 31.1372 31.0749 31.1103 31.1963C31.0908 31.2841 30.8604 32.575 30.5983 34.0648C30.3361 35.5547 30.1134 36.7824 30.1035 36.7929C30.0934 36.8035 28.4075 36.8035 26.3568 36.7929L22.6283 36.7737L24.0329 34.8502C25.2189 33.226 25.4375 32.8871 25.4375 32.6727C25.4375 32.3682 19.1066 15.7637 18.9155 15.567C18.837 15.4862 18.6793 15.4368 18.5 15.4368C18.3207 15.4368 18.163 15.4862 18.0845 15.567C17.8934 15.7637 11.5625 32.3682 11.5625 32.6727C11.5625 32.8871 11.7811 33.226 12.9671 34.8502L14.3717 36.7737L10.6432 36.7929C8.59253 36.8035 6.9065 36.8035 6.89638 36.7929C6.88634 36.7824 6.64923 35.4809 6.36949 33.9008L5.86081 31.0279L12.1598 21.7471C15.6241 16.6427 18.4839 12.4752 18.5147 12.4858C18.5455 12.4965 21.4001 16.6749 24.8582 21.7709ZM22.0693 27.1114C23.2064 30.0833 24.1367 32.5301 24.1367 32.5488C24.1367 32.605 21.8924 35.6589 21.8357 35.6798C21.7964 35.6944 20.0598 23.14 19.8979 21.6709C19.8593 21.3202 19.718 20.9662 22.0693 27.1114Z"
+                            class="fill-secondary-white group-hover:fill-primary-dark transition-all duration-500 ease-linear" />
+                        </svg>
+                      </div>
+                      <h5
+                        class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-white sm:mb-2 mt-3 sm:mt-5">
+                        Safari Plains
+                      </h5>
+                      <p class="text-body2 text-white">
+                        Wildlife safaris, cultural immersion, photographic
+                        tours, luxury tented safari experience.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="destination-bg-img absolute inset-0 -z-[1]">
+            <div
+              class="destination-process-img img-1 bg-[url('/assets/images/home2/destinationbg1.png')] bg-cover bg-center bg-no-repeat absolute inset-0 opacity-100 transition-all duration-700">
+            </div>
+            <div
+              class="destination-process-img img-2 bg-[url('/assets/images/home2/destinationbg2.png')] bg-cover bg-center bg-no-repeat absolute inset-0 opacity-0 transition-all duration-700">
+            </div>
+            <div
+              class="destination-process-img img-3 bg-[url('/assets/images/home2/destinationbg3.png')] bg-cover bg-center bg-no-repeat absolute inset-0 opacity-0 transition-all duration-700">
+            </div>
+            <div
+              class="destination-process-img img-4 bg-[url('/assets/images/home2/destinationbg4.png')] bg-cover bg-center bg-no-repeat absolute inset-0 opacity-0 transition-all duration-700">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- choose us  -->
+  <div
+    class="relative bg-[url('/assets/images/home2/choosebg.png')] bg-top bg-cover bg-no-repeat bg-fixed py-[50px] mt-[70px] md:mt-[80px] xl:mt-[100px] aboutBanner-overlay overflow-hidden">
+    <div class="grid grid-cols-1 xl:grid-cols-2 items-center gap-[30px] md:gap-10 xl:gap-[50px] container">
+      <div class="">
+        <div data-aos="fade-up" data-aos-offset="500"
+          class="flex justify-center xl:justify-start items-center gap-[10px]">
+          <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+          <p class="text-body1 font-bold text-primary-dark">Why Choose Us</p>
+        </div>
+
+        <div class="mt-[10px]">
+          <h1 data-cursor="-opaque"
+            class="headline text-[26px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center xl:text-left">
+            Experience Unmatched
+          </h1>
+          <h1 data-cursor="-opaque"
+            class="headline text-[26px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center xl:text-left">
+            Comfort and Adventure
+          </h1>
+        </div>
+
+        <div class="mt-5 sm:mt-[25px] grid grid-cols-1 sm:grid-cols-2 items-center gap-4 sm:gap-5">
+          <div data-aos="flip-left" data-aos-duration="500"
+            class="bg-secondary-white rounded-[20px] p-4 sm:p-5 border-b-[3px] border-primary-dark flex flex-col gap-1 sm:gap-[10px] items-center">
+            <img src="assets/images/home2/chooseIcon1.svg" alt="icon" />
+            <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black text-center">
+              Expert Guides
+            </h5>
+            <p class="text-body3 text-secondary-black text-center">
+              Certified naturalists and adventure specialists with decades of
+              wilderness experience
+            </p>
+          </div>
+
+          <div data-aos="flip-right" data-aos-duration="500"
+            class="bg-secondary-white rounded-[20px] p-3 sm:p-5 border-b-[3px] border-primary-dark flex flex-col gap-1 sm:gap-[10px] items-center">
+            <img src="assets/images/home2/chooseIcon2.svg" alt="icon" />
+            <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black text-center">
+              Premium Locations
+            </h5>
+            <p class="text-body3 text-secondary-black text-center">
+              Carefully selected destinations offering the perfect balance of
+              beauty and accessibility
+            </p>
+          </div>
+
+          <div data-aos="flip-left" data-aos-duration="500"
+            class="bg-secondary-white rounded-[20px] p-4 sm:p-5 border-b-[3px] border-primary-dark flex flex-col gap-1 sm:gap-[10px] items-center">
+            <img src="assets/images/home2/chooseIcon3.svg" alt="icon" />
+            <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black text-center">
+              Curated Journeys
+            </h5>
+            <p class="text-body3 text-secondary-black text-center">
+              Thoughtfully designed itineraries that maximize adventure while
+              ensuring comfort
+            </p>
+          </div>
+
+          <div data-aos="flip-right" data-aos-duration="500"
+            class="bg-secondary-white rounded-[20px] p-4 sm:p-5 border-b-[3px] border-primary-dark flex flex-col gap-1 sm:gap-[10px] items-center">
+            <img src="assets/images/home2/chooseIcon4.svg" alt="icon" />
+            <h5 class="text-[20px] sm:text-[24px] leading-7 sm:leading-8 font-bold text-secondary-black text-center">
+              24/7 Support
+            </h5>
+            <p class="text-body3 text-secondary-black text-center">
+              Round-the-clock assistance from our dedicated team throughout
+              your entire journey
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <img data-aos="fade-left" data-aos-duration="500" src="assets/images/home2/chooseImg.png" alt="img"
+        class="w-[288px] sm:w-[600px] xl:w-full mx-auto xl:mx-0" />
+    </div>
+  </div>
+
+  <!-- history  -->
+  <div
+    class="bg-[url('/assets/images/home2/history.png')] bg-fixed bg-center bg-cover bg-no-repeat py-[80px] sm:py-[120px] md:py-[186px] mt-[70px] md:mt-[80px] xl:mt-[100px] relative overflow-hidden">
+    <div class="container">
+      <div class="  ">
+        <div data-aos="fade-up" data-aos-offset="500" class="flex justify-start items-center gap-[10px]">
+          <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+          <p class="text-body1 font-bold text-primary-dark">Our history</p>
+        </div>
+        <div class="mt-[10px]">
+          <h1 data-cursor="-opaque"
+            class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-secondary-white">
+            Capturing Nature’s
+          </h1>
+          <h1 data-cursor="-opaque"
+            class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-secondary-white">
+            Beauty in Focus
+          </h1>
+        </div>
+        <div class="flex justify-start items-start">
+          <a href="#"
+            class="mt-[25px] sm:mt-10 flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-white before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 py-[6px] md:py-2 overflow-hidden rounded-[10px] group">
+            <p
+              class="text-body3 md:text-body2 font-bold text-secondary-white group-hover:text-primary-dark transition-all duration-500 ease-linear">
+              Read More
+            </p>
+            <span
+              class="bg-secondary-white group-hover:bg-primary-dark p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-white"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- pricingplan  -->
+  <div class="pt-[70px] md:pt-[80px] xl:pt-[100px] container overflow-hidden">
+    <div class="">
+      <div data-aos="fade-up" data-aos-offset="500" class="flex justify-center items-center gap-[10px]">
+        <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+        <p class="text-body1 font-bold text-primary-dark">Package Pricing</p>
+      </div>
+
+      <div class="mt-[10px]">
+        <h1 data-cursor="-opaque"
+          class="headline text-[26px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Choose Your Perfect Stay
+        </h1>
+        <h1 data-cursor="-opaque"
+          class="headline text-[26px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Package
+        </h1>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-[30px] lg:mt-10 xl:mt-[50px]">
+      <div data-aos="flip-left" data-aos-offset="500"
+        class="relative bg-secondary-white rounded-[20px] p-4 md:p-5 lg:p-4 xl:p-5 2xl:p-[25px] transition-all duration-300 ease-linear overflow-hidden w-[288px] sm:w-full mx-auto sm:mx-0">
+        <div
+          class="absolute -right-[32px] top-[25px] bg-primary-dark text-body2 sm:text-body1 text-secondary-white font-bold py-[1px] px-[32px] rotate-45">
+          Essential
+        </div>
+
+        <div class="flex justify-start items-start gap-4 xl:gap-[30px]">
+          <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="60" height="60" rx="10" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M44.5317 10.1008C43.6358 10.3503 42.6617 11.0204 42.1513 11.7387C41.9327 12.0462 41.6059 12.7048 41.4587 13.1343C41.4143 13.264 40.6069 13.2711 25.9769 13.2711C9.49503 13.2711 10.1937 13.2555 10.0514 13.6263C9.90797 14.0002 10.0229 14.3282 10.9388 16.1596L11.8749 18.0309L10.9388 20.2166C10.3705 21.5438 10.0028 22.5044 10.0026 22.6622C10.0024 22.8213 10.3681 23.7749 10.9458 25.1221L11.8893 27.3221L10.9461 29.5247C10.3718 30.8658 10.0029 31.8289 10.0029 31.9869C10.0029 32.145 10.3725 33.1096 10.9481 34.4539L11.8934 36.6612L10.9481 38.8709C10.3665 40.2305 10.0029 41.1814 10.0029 41.3428C10.0029 41.5045 10.3603 42.4369 10.9349 43.7743L11.867 45.9437L10.9349 47.4949C10.1659 48.7747 10.0029 49.0997 10.0029 49.3528C10.0029 49.5724 10.0543 49.7078 10.1837 49.8295L10.3645 49.9994H28.2129C47.9065 49.9994 46.4147 50.0373 47.4975 49.5093C48.188 49.1725 49.1658 48.1964 49.5113 47.4988C50.0356 46.4404 50.0002 47.7213 49.9992 29.841C49.9984 15.8643 49.9824 13.5634 49.8841 13.1936C49.4881 11.7052 48.2844 10.5012 46.7966 10.105C46.2775 9.96688 45.0213 9.96454 44.5317 10.1008ZM46.9052 11.6611C47.477 11.9411 48.0492 12.5144 48.3324 13.0913L48.5549 13.5446L48.5753 27.4365L48.5957 41.3285L48.1752 40.9859C47.3465 40.3106 46.4245 39.9963 45.277 39.9977C44.3632 39.9988 43.6273 40.2323 42.9108 40.7488L42.735 40.8755L42.7358 27.3663C42.7365 15.8079 42.7529 13.8034 42.8497 13.4848C43.1079 12.6333 43.8719 11.8367 44.721 11.5333C45.3286 11.3163 46.3188 11.3742 46.9052 11.6611ZM41.3476 29.7793L41.3679 44.8809L41.6167 45.4063C42.2219 46.6842 43.3587 47.3904 44.7122 47.3292C45.7873 47.2804 46.6616 46.7187 47.0849 45.8046C47.8553 44.1409 47.0316 42.4216 45.3325 42.1467L45.0005 42.093V42.7874V43.4819L45.2737 43.5808C45.9163 43.8133 46.1437 44.5715 45.7701 45.2364C45.2511 46.1602 44.0094 46.1687 43.2046 45.2541C42.8332 44.832 42.7079 44.428 42.7501 43.7881C42.8089 42.8973 43.3806 42.0488 44.2026 41.6325C44.6956 41.3827 45.6033 41.3316 46.1744 41.5213C47.0599 41.8156 47.781 42.4125 48.183 43.1843C48.5372 43.8643 48.6111 44.2457 48.5815 45.2408C48.5573 46.0503 48.5322 46.179 48.3061 46.6566C47.9603 47.3868 47.4502 47.9066 46.7303 48.2625L46.1413 48.5537L29.0437 48.5738C16.4056 48.5886 11.9602 48.5709 12.0002 48.506C12.8061 47.2016 13.362 46.1821 13.362 46.0084C13.362 45.8902 12.9402 44.8084 12.4246 43.6044C11.909 42.4003 11.4872 41.3747 11.4872 41.3253C11.4872 41.2758 11.909 40.2502 12.4246 39.0462C12.9402 37.8422 13.362 36.7696 13.362 36.6627C13.362 36.5559 12.9402 35.4834 12.4246 34.2793C11.909 33.0753 11.4872 32.0493 11.4872 31.9994C11.4872 31.9496 11.9087 30.9241 12.424 29.7207C12.9392 28.5173 13.361 27.4433 13.3614 27.3341C13.3617 27.225 12.9402 26.1538 12.4246 24.9538C11.909 23.7538 11.4872 22.7239 11.4872 22.6653C11.4872 22.6066 11.909 21.5735 12.4246 20.3694C12.9402 19.1654 13.362 18.0952 13.362 17.9912C13.362 17.8871 13.0103 17.099 12.5804 16.2398L11.7989 14.6777H26.5631H41.3273L41.3476 29.7793ZM17.1118 15.9819C17.0473 16.0064 16.9341 16.0793 16.8601 16.1436C16.6549 16.3224 14.5936 22.5872 14.6569 22.8397C14.7576 23.2409 15.0209 23.3518 15.8724 23.3518H16.643V24.3677V25.3836H17.3461H18.0492V24.3677V23.3518H18.8339C19.563 23.3518 19.6323 23.3382 19.8104 23.16C19.9466 23.0238 20.0022 22.8823 20.0022 22.6717C20.0022 22.4997 19.5723 21.0849 18.9791 19.3047C18.1897 16.9358 17.9176 16.2094 17.7877 16.1255C17.5773 15.9895 17.2655 15.9232 17.1118 15.9819ZM31.9131 17.733C31.2983 18.339 30.7533 18.9361 30.7021 19.0599C30.5461 19.4365 30.6774 19.674 31.508 20.5184L32.2998 21.3234L31.5498 22.0836C31.1374 22.5018 30.7576 22.9267 30.706 23.0279C30.5032 23.4259 30.6462 23.6524 31.8633 24.8601C33.3745 26.3598 33.2896 26.3497 34.4709 25.1716L35.3104 24.3345L36.1597 25.1716C36.9757 25.976 37.0222 26.0088 37.3472 26.0088C37.6788 26.0088 37.7081 25.9861 38.8431 24.8507C39.9781 23.7153 40.0008 23.686 40.0008 23.3543C40.0008 23.0292 39.9681 22.9827 39.1639 22.1664L38.3271 21.3169L39.1639 20.4771C39.948 19.6903 40.0008 19.6177 40.0008 19.3252C40.0008 19.0266 39.9486 18.9608 38.8085 17.8221C37.2642 16.2797 37.3675 16.2936 36.1661 17.4656L35.3109 18.2998L34.4646 17.4656C33.2864 16.3042 33.372 16.2952 31.9131 17.733ZM35.3198 19.9916C35.6339 19.9916 35.6895 19.9521 36.4989 19.1542L37.3485 18.3168L37.8309 18.7993L38.3132 19.2818L37.4775 20.1391C36.6877 20.9493 36.6417 21.0143 36.6417 21.3201C36.6417 21.6259 36.6877 21.6909 37.4775 22.501L38.3132 23.3583L37.8309 23.8408L37.3485 24.3233L36.4989 23.4859C35.6895 22.6881 35.6339 22.6485 35.3198 22.6485C35.0068 22.6485 34.9479 22.6897 34.1514 23.4668L33.3126 24.2851L32.8292 23.7972L32.3458 23.3093L33.1587 22.4988C33.6532 22.0059 33.9869 21.6086 34.0106 21.4847C34.0752 21.1465 33.8816 20.8474 33.0957 20.0715L32.3456 19.331L32.8291 18.843L33.3126 18.3551L34.1514 19.1733C34.9479 19.9504 35.0068 19.9916 35.3198 19.9916ZM17.877 20.5191L18.3496 21.9452H17.3317C16.5502 21.9452 16.3223 21.9226 16.3502 21.8475C16.3702 21.7939 16.5927 21.1264 16.8446 20.3644C17.0965 19.6025 17.3255 19.0047 17.3535 19.036C17.3815 19.0673 17.617 19.7347 17.877 20.5191ZM28.9857 19.9714L28.3215 19.9971L28.3735 20.6781C28.4021 21.0527 28.4286 21.368 28.4323 21.3787C28.4361 21.3894 28.7379 21.3982 29.1031 21.3982H29.7671V20.6558C29.7671 20.2475 29.7407 19.9207 29.7085 19.9296C29.6764 19.9384 29.3511 19.9572 28.9857 19.9714ZM26.1489 20.2811C25.7598 20.3559 25.5504 20.4311 25.5719 20.4881C25.5904 20.5374 25.6695 20.8505 25.7478 21.184C25.8587 21.6566 25.917 21.7831 26.0123 21.7574C26.0796 21.7394 26.3753 21.6817 26.6696 21.6293L27.2046 21.5339L27.1537 21.0949C27.029 20.0198 27.1208 20.0941 26.1489 20.2811ZM23.6634 21.3396C22.869 22.0174 22.8697 22.0118 23.516 22.4911L24.0675 22.9L24.437 22.5669C24.6402 22.3836 24.8372 22.2066 24.8748 22.1735C24.9304 22.1246 24.2521 20.9293 24.1688 20.9293C24.1553 20.9293 23.9279 21.114 23.6634 21.3396ZM22.2489 23.8793C22.2213 24.1771 22.3158 25.1269 22.3811 25.207C22.4149 25.2487 23.6707 24.7933 23.6722 24.7389C23.6731 24.7067 23.6738 24.4732 23.6738 24.22V23.7595L23.1174 23.6339C22.2912 23.4472 22.289 23.4478 22.2489 23.8793ZM23.6743 26.0819L23.167 26.5404L23.3227 26.7139C23.6117 27.0358 24.3925 27.5947 24.4437 27.5163C24.4714 27.4738 24.6511 27.1999 24.8429 26.9075L25.1918 26.3759L24.9999 26.251C24.8943 26.1823 24.6803 26.0117 24.5244 25.872C24.3684 25.7324 24.2274 25.6192 24.2112 25.6206C24.1949 25.6221 23.9533 25.8296 23.6743 26.0819ZM25.8962 27.5361C25.748 27.8613 25.6268 28.1529 25.6268 28.184C25.6268 28.2434 26.8015 28.8471 26.8377 28.8064C26.8978 28.7385 27.4235 27.6437 27.4235 27.5862C27.4235 27.5181 27.3348 27.4703 26.5797 27.131L26.1655 26.9449L25.8962 27.5361ZM28.2576 28.784C28.0562 29.064 27.8834 29.3189 27.8736 29.3506C27.8638 29.3822 28.0555 29.5962 28.2998 29.8261L28.744 30.2442L29.2503 29.8261C29.5288 29.5962 29.759 29.3672 29.7619 29.3174C29.7671 29.2267 28.776 28.275 28.6764 28.275C28.6474 28.275 28.4589 28.504 28.2576 28.784ZM19.1721 28.6488C19.0808 28.6628 18.9359 28.7513 18.8501 28.8457C18.7601 28.9447 18.2568 30.3337 17.6606 32.1279C16.5486 35.475 16.5187 35.6262 16.9158 35.8866C17.0566 35.9789 17.3004 36.0114 17.8512 36.0114H18.596V37.0273V38.0432H19.2991H20.0022V37.0273V36.0114H21.3302H22.6583V37.0273V38.0432H23.3613H24.0644V37.0273V36.0114H24.8491C25.5782 36.0114 25.6475 35.9978 25.8256 35.8195C25.9516 35.6936 26.0174 35.5395 26.0174 35.3703C26.0174 35.0104 24.0016 28.9936 23.8203 28.8123C23.5755 28.5673 23.0841 28.5919 22.8414 28.8612C22.7416 28.9719 22.4073 29.8472 22.0223 31.0059C21.6644 32.0827 21.353 32.9637 21.3302 32.9637C21.3075 32.9637 20.995 32.0758 20.636 30.9906C20.2769 29.9053 19.9143 28.9418 19.8302 28.8494C19.6699 28.6734 19.4508 28.6066 19.1721 28.6488ZM29.9013 30.8354C29.5356 31.037 29.3832 31.1636 29.409 31.2445C29.64 31.9671 29.8178 32.3334 29.9231 32.3032C30.7512 32.0659 31.173 31.9235 31.1715 31.8816C31.1646 31.6825 30.6428 30.5779 30.5483 30.5626C30.4839 30.5522 30.1927 30.6749 29.9013 30.8354ZM20.3147 34.5446C20.3147 34.5777 19.8752 34.6048 19.3382 34.6048C18.8011 34.6048 18.3617 34.5794 18.3617 34.5484C18.3617 34.5173 18.581 33.8307 18.8491 33.0226L19.3364 31.5532L19.8256 33.0188C20.0945 33.8249 20.3147 34.5115 20.3147 34.5446ZM23.8321 33.087C24.0888 33.8547 24.2988 34.5101 24.2988 34.5437C24.2988 34.5773 23.8556 34.6048 23.3139 34.6048C22.5587 34.6048 22.3376 34.582 22.3654 34.5071C22.3854 34.4534 22.6076 33.7868 22.8591 33.026C23.1107 32.2651 23.3275 31.6535 23.3409 31.667C23.3545 31.6804 23.5755 32.3195 23.8321 33.087ZM36.2654 32.7749C36.1586 32.8498 35.5311 34.0138 34.6792 35.7177C33.452 38.1722 33.276 38.57 33.3181 38.7945C33.3734 39.0898 33.6855 39.3716 33.9571 39.3716C34.0587 39.3716 34.1418 39.4001 34.1418 39.4349C34.1418 39.4697 33.9828 39.9356 33.7883 40.4703C33.2943 41.8288 33.253 42.0031 33.3623 42.267C33.5148 42.6354 33.8454 42.7319 34.9544 42.7319H35.9386V43.7087V44.6855H36.6417H37.3447V43.716V42.7466L38.4843 42.7197C39.6221 42.6929 39.6243 42.6924 39.8124 42.4735C40.0857 42.1555 40.054 41.8905 39.5848 40.5762L39.1687 39.4107L39.4481 39.3512C39.8003 39.2763 40.0008 39.0394 40.0008 38.6983C40.0008 38.3602 37.2676 32.8553 37.039 32.7329C36.8166 32.6139 36.4682 32.6328 36.2654 32.7749ZM30.9389 33.3271C30.8315 33.3433 30.5942 33.3758 30.4116 33.3994L30.0796 33.4422V34.1016V34.7611H30.7827H31.4858V34.0187C31.4858 33.199 31.5179 33.2397 30.9389 33.3271ZM37.9742 37.9834C37.6514 38.0706 37.4632 38.3243 37.4756 38.6554C37.4814 38.8129 37.6781 39.4782 37.9126 40.1336L38.339 41.3253H36.6617C35.0955 41.3253 34.988 41.3162 35.0391 41.1885C35.3753 40.3477 35.8605 38.8315 35.8605 38.6221C35.8605 38.3232 35.6601 38.0743 35.3586 37.9986C35.1659 37.9503 35.1675 37.9459 35.9224 36.4331L36.6794 34.9163L37.4331 36.4211L38.1867 37.926L37.9742 37.9834ZM29.8228 36.4607C29.7485 36.7508 29.688 37.0274 29.6884 37.0754C29.6889 37.156 30.7133 37.5755 30.9074 37.5747C30.9944 37.5743 31.3295 36.5373 31.3295 36.2685C31.3295 36.1473 31.2327 36.1048 30.7812 36.0273C29.9368 35.8825 29.9755 35.8649 29.8228 36.4607ZM28.8441 38.7122C28.6643 38.9943 28.5172 39.2513 28.5172 39.2833C28.5172 39.3593 29.4918 40.0749 29.5953 40.0749C29.6725 40.0749 30.3921 39.0104 30.3921 38.896C30.3921 38.8475 29.2822 38.1995 29.1993 38.1995C29.1837 38.1995 29.0238 38.4302 28.8441 38.7122ZM27.2061 40.6439C26.9819 40.8709 26.7986 41.0844 26.7986 41.1183C26.7986 41.2083 27.6095 42.176 27.6713 42.1597C27.7001 42.1521 27.9585 41.9197 28.2455 41.6433L28.7674 41.1409L28.2712 40.6895C27.9984 40.4411 27.7388 40.2365 27.6943 40.2347C27.6499 40.2328 27.4302 40.417 27.2061 40.6439ZM25.2167 42.1319C24.9266 42.3108 24.6898 42.4925 24.6904 42.5359C24.6909 42.5792 24.8322 42.8685 25.0042 43.1787L25.3169 43.7429L25.9211 43.3805C26.2533 43.1812 26.5388 43.0074 26.5556 42.9944C26.5939 42.9645 25.8361 41.7943 25.783 41.8015C25.7616 41.8044 25.5067 41.9531 25.2167 42.1319ZM15.2755 42.6542L14.8111 43.1236L15.5704 43.8859L16.3297 44.6483L15.5698 45.4084L14.81 46.1685L15.3145 46.6778L15.8191 47.187L16.5827 46.4261L17.3461 45.6653L18.1096 46.4261L18.8731 47.187L19.3777 46.6778L19.8823 46.1685L19.1224 45.4084L18.3625 44.6483L19.1219 43.8859L19.8811 43.1236L19.4168 42.6542C19.1614 42.3961 18.9169 42.1849 18.8734 42.1849C18.8298 42.1849 18.4685 42.5095 18.0702 42.9062L17.3461 43.6274L16.622 42.9062C16.2238 42.5095 15.8624 42.1849 15.8189 42.1849C15.7754 42.1849 15.5309 42.3961 15.2755 42.6542ZM22.8777 43.2262C22.6332 43.3217 22.4099 43.4231 22.3816 43.4515C22.3388 43.4942 22.6308 44.655 22.7097 44.7562C22.7601 44.8207 24.0644 44.3325 24.0644 44.2491C24.0644 44.2013 23.9651 43.9195 23.8438 43.6229C23.5878 42.9968 23.5279 42.9722 22.8777 43.2262ZM20.3307 43.8432L19.839 43.9186L19.8919 44.5951C19.921 44.9672 19.9553 45.2838 19.9681 45.2987C19.9809 45.3137 20.3138 45.2818 20.7079 45.2279L21.4244 45.13L21.3761 44.8278C21.3495 44.6616 21.2903 44.3506 21.2444 44.1367C21.1509 43.7006 21.1862 43.7118 20.3307 43.8432Z"
+              fill="white" />
+          </svg>
+
+          <div class="flex flex-col gap-[10px] w-[260px]">
+            <h2
+              class="text-[30px] sm:text-[35px] md:text-[40px] xl:text-[44px] leading-10 sm:leading-[45px] md:leading-[50px] xl:leading-[56px] font-bold text-secondary-black">
+              $199<span class="text-body2 font-normal">/night</span>
+            </h2>
+
+            <p class="text-body1 text-secondary-black font-bold">
+              Perfect for budget-conscious adventurers
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-[25px] space-y-[10px]">
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Basic amenities and linens
+            </p>
+          </div>
+
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Access to hiking trails
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Comfortable glamping accommodation
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Campfire area access
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">24/7 basic support</p>
+          </div>
+        </div>
+
+        <div class="mt-7 xl:mt-10">
+          <a href="pricingPlan.html"
+            class="flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 py-[6px] md:py-2 overflow-hidden rounded-[10px] group">
+            <p class="text-body3 md:text-body2 font-bold text-secondary-white transition-all duration-500 ease-linear">
+              Buy Now
+            </p>
+            <span
+              class="bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="flip-right" data-aos-offset="500"
+        class="relative bg-primary-dark rounded-[20px] p-4 md:p-5 lg:p-4 xl:p-5 2xl:p-[25px] transition-all duration-300 ease-linear overflow-hidden w-[288px] sm:w-full mx-auto sm:mx-0">
+        <div
+          class="absolute -right-[32px] top-[25px] bg-secondary-white text-body2 sm:text-body1 text-primary-dark font-bold py-[1px] px-[32px] rotate-45">
+          Ultimate
+        </div>
+
+        <div class="flex justify-start items-start gap-4 xl:gap-[30px]">
+          <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="60" height="60" rx="10" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M33.8125 10.1047C29.8139 10.784 26.5383 13.6016 25.248 17.4717C24.7698 18.906 24.5996 20.5586 24.7639 22.1726L24.8258 22.7808H23.8841H22.9424L22.9423 21.3094C22.9422 19.654 22.8893 19.4395 22.4005 19.1118L22.1322 18.932L17.2392 18.9533L12.3461 18.9746L11.8189 19.2252C11.1367 19.5496 10.5729 20.1153 10.2497 20.8L10 21.329V34.4739V47.6189L10.2497 48.1479C10.5729 48.8326 11.1367 49.3983 11.8189 49.7227L12.3461 49.9732L30.8408 49.9949C41.0129 50.0068 49.4158 49.9971 49.514 49.9732C49.6121 49.9493 49.7615 49.816 49.846 49.6768C49.9972 49.4281 49.9997 49.2079 50 36.2593C50.0003 23.1992 49.999 23.0935 49.8439 22.9378C49.6972 22.7905 49.5832 22.7808 48.0081 22.7808H46.3287L46.3854 22.5258C46.4858 22.074 46.4496 19.4841 46.3347 18.8962C45.4476 14.3588 41.8615 10.835 37.3904 10.1074C36.5177 9.96536 34.6411 9.96395 33.8125 10.1047ZM34.9098 11.6566C34.9183 12.5259 36.1481 12.574 36.2857 11.7105L36.3347 11.4029L36.6572 11.4474C37.6338 11.5821 38.8157 11.9071 39.3859 12.1977C39.6374 12.326 39.669 12.3699 39.6009 12.4974C39.4649 12.7525 39.5104 13.1067 39.709 13.3384C39.8639 13.5191 39.9559 13.5559 40.2342 13.5486C40.5099 13.5413 40.6086 13.4954 40.7732 13.2974L40.9747 13.0552L41.4405 13.4206C41.996 13.8563 42.6201 14.4848 43.0755 15.0669L43.4071 15.491L43.1455 15.7535C42.8003 16.0999 42.7923 16.4228 43.1208 16.7524C43.361 16.9935 43.6183 17.0247 43.9988 16.8591C44.1108 16.8104 44.1707 16.8776 44.3231 17.2234C44.6312 17.9225 44.8874 18.9006 45.0235 19.8968C45.0603 20.166 45.0478 20.191 44.8768 20.191C44.3058 20.191 43.9818 20.7091 44.2219 21.2382C44.3182 21.4501 44.5922 21.6036 44.8743 21.6036C45.0453 21.6036 45.0558 21.6277 45.0187 21.9372C44.9331 22.6508 44.6783 23.6714 44.431 24.2908C44.2163 24.8286 44.1458 24.9345 44.0168 24.913C43.3466 24.8008 43.3639 24.7983 43.1208 25.0423C42.7919 25.3724 42.8003 25.6948 43.1468 26.0424L43.4097 26.3062L42.9144 26.9274C42.4587 27.4989 41.9352 28.001 41.2439 28.5294L40.9726 28.7369L40.7653 28.4878C40.5923 28.2798 40.5031 28.2385 40.2268 28.2385C39.6507 28.2385 39.3652 28.7841 39.6295 29.3799C39.6736 29.4796 39.5548 29.5545 39.036 29.7535C38.2874 30.0407 37.4096 30.271 36.7646 30.3496L36.315 30.4044V30.1677C36.315 29.842 36.0294 29.5352 35.6734 29.4783C35.4231 29.4384 35.3514 29.4646 35.1455 29.6711C34.9802 29.837 34.9073 29.9863 34.9073 30.159V30.4079L34.4968 30.3553C33.5525 30.2344 31.5446 29.6328 31.5446 29.4709C31.5446 29.4447 31.5856 29.3097 31.6357 29.1708C31.9005 28.4355 30.961 27.9099 30.436 28.4996L30.2214 28.7406L29.8468 28.4592C29.3099 28.0557 28.539 27.2882 28.1403 26.7598L27.7969 26.3048L28.0363 26.09C28.4389 25.729 28.3479 25.0987 27.8641 24.8976C27.6722 24.8178 27.5634 24.8155 27.3668 24.8868C27.2284 24.9371 27.0938 24.9782 27.0677 24.9782C26.9065 24.9782 26.2889 22.9345 26.1844 22.0549L26.1307 21.6036H26.3699C27.2085 21.6036 27.2822 20.3529 26.4516 20.2196L26.1316 20.1682L26.1828 19.7677C26.2679 19.1016 26.521 18.1157 26.7798 17.4423C26.9795 16.9227 27.0482 16.8163 27.1535 16.8631C27.2245 16.8946 27.4127 16.9359 27.5717 16.9548C28.216 17.0314 28.5249 16.186 28.0241 15.7165L27.7881 15.4953L28.2519 14.9199C28.7683 14.2791 29.0966 13.9533 29.7778 13.4058L30.2397 13.0345L30.3613 13.2356C30.6317 13.683 31.2818 13.6952 31.5534 13.258C31.6992 13.023 31.704 12.8881 31.5813 12.46C31.5425 12.3244 31.6136 12.2717 32.0848 12.0879C32.9594 11.7464 33.9836 11.492 34.8096 11.4111C34.8692 11.4053 34.9083 11.5009 34.9098 11.6566ZM37.9963 16.4691C36.5339 17.305 35.3071 17.99 35.2699 17.9912C35.2329 17.9926 34.4939 17.5919 33.6277 17.1008C32.7616 16.6098 31.9403 16.1507 31.8027 16.0806C31.4634 15.9079 31.138 15.9205 30.8905 16.116C30.7255 16.2461 30.6844 16.3453 30.6844 16.6125C30.6844 16.8956 30.8398 17.2227 31.7059 18.7632L32.7274 20.5801L31.1976 23.2912C29.5711 26.1736 29.4918 26.3711 29.8242 26.7047C30.1392 27.0208 30.3403 26.9393 33.1054 25.3747C34.5507 24.5569 35.7876 23.8669 35.854 23.8413C35.9267 23.8133 36.6962 24.2023 37.7863 24.8181C39.7844 25.9468 39.985 26.0109 40.3554 25.6393C40.6994 25.294 40.6021 25.002 39.491 23.0436C38.9485 22.0875 38.5046 21.2707 38.5046 21.2286C38.5046 21.1864 39.1906 19.938 40.0291 18.4545C40.9309 16.8587 41.5537 15.6733 41.554 15.5519C41.5542 15.439 41.4815 15.2536 41.3924 15.1398C41.0782 14.7391 40.9024 14.8079 37.9963 16.4691ZM38.2585 18.7196C37.9132 19.3347 37.4501 20.1625 37.2293 20.5591C36.9202 21.1147 36.805 21.2612 36.7279 21.197C36.6728 21.1511 36.6278 20.9925 36.6278 20.8446C36.6278 20.2877 36.262 19.9003 35.6869 19.8483C35.5103 19.8324 35.3348 19.7881 35.2967 19.7499C35.2566 19.7097 35.9913 19.2432 37.0421 18.6414C38.04 18.0698 38.8632 17.6019 38.8715 17.6017C38.8797 17.6014 38.6038 18.1045 38.2585 18.7196ZM33.1451 18.2829C33.4604 18.4338 33.4746 18.4705 33.2838 18.6437C33.1557 18.76 33.1345 18.7472 32.9775 18.4597C32.8848 18.2897 32.8224 18.1506 32.8388 18.1506C32.8553 18.1506 32.9931 18.2101 33.1451 18.2829ZM21.5348 31.8842V43.4989H17.1719C12.5198 43.4989 12.2431 43.5186 11.6375 43.8941C11.5009 43.9789 11.3663 44.0482 11.3384 44.0482C11.3105 44.0482 11.2971 39.0247 11.3086 32.8848L11.3294 21.7214L11.562 21.2999C11.6899 21.0681 11.9043 20.7945 12.0383 20.692C12.5757 20.2806 12.571 20.281 17.2141 20.275L21.5348 20.2695V31.8842ZM34.5324 20.9725C34.6342 21.5708 34.938 21.8774 35.5296 21.9788C35.7111 22.0098 35.8629 22.0706 35.867 22.1137C35.8736 22.1812 35.0491 22.672 32.8013 23.9392L32.2985 24.2227L32.6058 23.6725C32.7749 23.3698 33.2299 22.5517 33.617 21.8542C34.0041 21.1569 34.3555 20.5972 34.3979 20.6107C34.4403 20.624 34.5008 20.7869 34.5324 20.9725ZM38.2185 23.3691C38.4107 23.7141 38.4112 23.7199 38.2448 23.6316C37.7588 23.3735 37.7231 23.3306 37.8648 23.1743C37.9372 23.0946 38.0021 23.0264 38.0092 23.0228C38.0162 23.0191 38.1105 23.175 38.2185 23.3691ZM25.4743 24.9782C26.8804 28.4834 30.0395 31.0519 33.7271 31.6879C34.6943 31.8548 36.3828 31.8548 37.3581 31.6882C38.0427 31.5711 38.1267 31.5706 38.286 31.6826C38.653 31.9405 39.3178 31.725 39.3791 31.3282C39.397 31.2121 39.5678 31.0964 39.9963 30.9098C40.7151 30.5968 41.5017 30.1316 42.1709 29.6234L42.6702 29.2444L43.6959 30.2752C45.1174 31.7036 46.6458 32.6917 48.143 33.1503L48.6709 33.3121L48.6684 35.7176C48.6663 37.7084 48.6461 38.1494 48.5511 38.2755C48.4036 38.471 48.4036 38.8739 48.5511 39.0695C48.6458 39.1952 48.6663 39.6232 48.6684 41.5173L48.6709 43.8128H47.6112C46.426 43.8128 46.1766 43.8849 46.0159 44.2741C45.9046 44.5437 45.9621 44.7978 46.191 45.0488C46.3442 45.2167 46.4089 45.2254 47.5114 45.2254H48.6709V45.8139V46.4025H46.8828C45.2095 46.4025 45.0818 46.4126 44.8946 46.5604C44.5 46.8719 44.5875 47.5661 45.0433 47.74C45.1515 47.7813 46.0121 47.8151 46.9555 47.8151H48.6709V48.2467V48.6784H30.8116C11.3784 48.6784 12.6417 48.7072 12.0446 48.2501C11.7436 48.0197 11.4108 47.4367 11.3345 47.0065C11.2087 46.296 11.7363 45.375 12.4634 45.0362C12.8048 44.8771 12.9553 44.871 17.5213 44.833C22.1265 44.7946 22.2321 44.7903 22.448 44.6312C22.9634 44.2516 22.9422 44.5253 22.9423 38.2605C22.9424 31.7833 22.8558 32.4027 23.7025 32.8273C24.2998 33.1268 24.8361 33.6987 25.1567 34.378L25.4058 34.9056L25.4464 39.575C25.4834 43.8458 25.4992 44.2779 25.6302 44.6368C26.3463 46.5975 27.9958 47.8124 29.9415 47.8124C32.0174 47.8124 33.8457 46.3635 34.3206 44.3421C34.4081 43.9699 34.4361 43.3007 34.4369 41.5604C34.4376 40.19 34.473 39.1016 34.5248 38.8529C34.7199 37.9169 35.4285 37.0113 36.2671 36.626C37.5168 36.0518 38.8351 36.2865 39.8 37.2548C40.5238 37.981 40.7725 38.725 40.7725 40.1637C40.7725 40.8569 40.7946 40.9946 40.9346 41.1732C41.1603 41.4612 41.6347 41.4635 41.9191 41.1781L42.1203 40.9763L42.0838 39.7459C42.0442 38.412 41.93 37.9433 41.4375 37.0935C40.7068 35.8327 39.1021 34.9414 37.5713 34.9461C35.5338 34.9526 33.6952 36.4215 33.2261 38.4178C33.1387 38.79 33.1107 39.4592 33.1098 41.1995C33.1086 43.7016 33.0657 44.0746 32.6988 44.7731C32.0977 45.9176 30.6911 46.6413 29.5 46.419C28.2817 46.1917 27.4179 45.466 26.9553 44.281C26.8322 43.9658 26.8141 43.4597 26.7763 39.2611L26.7341 34.5917L26.5238 34.0639C25.9562 32.6393 24.7599 31.5802 23.353 31.2567L22.9424 31.1623V27.6364V24.1106L24.043 24.1324L25.1437 24.1542L25.4743 24.9782ZM48.6709 27.9656V31.8163L48.4949 31.7636C48.0536 31.6316 46.8187 30.9933 46.2721 30.6145C45.6197 30.1625 44.5641 29.196 44.0504 28.5803L43.7296 28.1957L44.0394 27.823C44.7571 26.9597 45.5727 25.5076 45.8909 24.5269L46.0246 24.1149H47.3477H48.6709V27.9656ZM39.8552 31.9394C39.6023 31.9884 39.3648 32.3317 39.3648 32.6482C39.3648 32.9928 39.7884 33.4537 40.1051 33.4537C40.3452 33.4537 40.6129 33.3263 40.7504 33.1467C40.8871 32.968 40.8722 32.4994 40.7231 32.2858C40.6189 32.1363 40.1348 31.8546 40.0516 31.8949C40.0395 31.9007 39.951 31.9208 39.8552 31.9394ZM41.2357 33.6831C40.5827 34.3384 41.5324 35.3614 42.2326 34.7569C42.4065 34.6068 42.4503 34.5027 42.4503 34.2388C42.4503 33.9654 42.4066 33.8694 42.1966 33.6812C41.8592 33.3786 41.5385 33.3793 41.2357 33.6831ZM42.9561 35.0172C42.3005 35.6751 43.2501 36.6979 43.9531 36.0911C44.1269 35.9409 44.1707 35.8369 44.1707 35.5729C44.1707 35.2995 44.127 35.2035 43.917 35.0153C43.5797 34.7128 43.2589 34.7134 42.9561 35.0172ZM44.8626 36.0407C44.6187 36.1446 44.4266 36.5522 44.4885 36.8349C44.5579 37.1521 44.9739 37.4561 45.3387 37.4561C45.9732 37.4561 46.2562 36.7 45.7896 36.2515C45.5477 36.0189 45.1347 35.925 44.8626 36.0407ZM46.595 37.2564C46.0496 37.8036 46.7459 38.7276 47.5038 38.4625C47.7312 38.3829 47.967 38.0542 47.967 37.8168C47.967 37.1861 47.0416 36.8081 46.595 37.2564ZM39.6776 41.8739C39.425 42.0021 39.2624 42.3463 39.3232 42.6241C39.3501 42.747 39.592 43.0623 39.8763 43.3451L40.3818 43.8478L39.8537 44.3817C39.3568 44.8843 39.3257 44.9367 39.3257 45.2736C39.3257 45.7265 39.5424 45.9317 40.0209 45.9317C40.3183 45.9317 40.3911 45.8869 40.8507 45.4215L41.3546 44.9113L41.826 45.378C42.3877 45.9341 42.6405 46.0511 43.0131 45.9277C43.3207 45.8259 43.447 45.6272 43.447 45.2454C43.447 45.0107 43.3688 44.8914 42.9134 44.4309L42.3798 43.8912L42.8975 43.3615C43.1822 43.0702 43.4396 42.7497 43.4695 42.6494C43.602 42.2041 43.1106 41.7099 42.6387 41.8139C42.5088 41.8426 42.1792 42.0773 41.8972 42.342L41.3896 42.8185L40.9442 42.3828C40.3046 41.7572 40.083 41.6682 39.6776 41.8739Z"
+              fill="#84994F" />
+          </svg>
+
+          <div class="flex flex-col gap-[10px] w-[260px]">
+            <h2
+              class="text-[30px] sm:text-[35px] md:text-[40px] xl:text-[44px] leading-10 sm:leading-[45px] md:leading-[50px] xl:leading-[56px] font-bold text-secondary-white">
+              $649<span class="text-body2 font-normal">/night</span>
+            </h2>
+
+            <p class="text-body1 text-secondary-white font-bold">
+              The pinnacle of luxury adventure
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-[25px] space-y-[10px]">
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-secondary-white"></i>
+            <p class="text-body2 text-secondary-white">
+              Private bathroom and shower
+            </p>
+          </div>
+
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-secondary-white"></i>
+            <p class="text-body2 text-secondary-white">
+              Luxury glamping with premium amenities
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-secondary-white"></i>
+            <p class="text-body2 text-secondary-white">
+              Guided adventure activities
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-secondary-white"></i>
+            <p class="text-body2 text-secondary-white">
+              Wellness services access
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-secondary-white"></i>
+            <p class="text-body2 text-secondary-white">
+              Gourmet meals included
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-7 xl:mt-10">
+          <a href="pricingPlan.html"
+            class="flex justify-center gap-[10px] items-center bg-secondary-white font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 py-[6px] md:py-2 overflow-hidden rounded-[10px] group">
+            <p
+              class="text-body3 md:text-body2 font-bold text-primary-dark group-hover:text-secondary-white transition-all duration-500 ease-linear">
+              Buy Now
+            </p>
+            <span
+              class="bg-primary-dark group-hover:bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-secondary-white group-hover:fill-secondary-black"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-secondary-white group-hover:fill-secondary-black"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-secondary-white group-hover:fill-secondary-black"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="flip-left" data-aos-offset="500"
+        class="relative bg-secondary-white rounded-[20px] p-4 md:p-5 lg:p-4 xl:p-5 2xl:p-[25px] transition-all duration-300 ease-linear overflow-hidden w-[288px] sm:w-full mx-auto sm:mx-0">
+        <div
+          class="absolute -right-[32px] top-[25px] bg-primary-dark text-body2 sm:text-body1 text-secondary-white font-bold py-[1px] px-[32px] rotate-45">
+          Premium
+        </div>
+
+        <div class="flex justify-start items-start gap-4 xl:gap-[30px]">
+          <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="60" height="60" rx="10" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M26.7759 10.0824C25.7902 10.242 24.8021 10.9571 24.334 11.8495L24.1014 12.293L23.5368 12.3478C22.8283 12.4164 22.3485 12.624 21.9046 13.0538C21.2277 13.7092 20.9984 14.5177 21.2067 15.5148C21.3981 16.4314 21.8521 17.0898 22.646 17.602C23.109 17.9006 23.1278 17.9266 23.2911 18.4918C23.3835 18.8119 23.5627 19.25 23.689 19.4653C23.9281 19.8726 24.6689 20.6628 25.0121 20.8767L25.2101 21.0002L24.8356 21.4161C24.3712 21.9317 24.0863 22.5203 23.9777 23.1886C23.9297 23.4836 23.8938 25.1097 23.893 27.0186L23.8915 30.3359L23.702 30.7356C23.0295 32.1531 21.1993 32.4094 20.1607 31.2314C19.8071 30.8306 19.6864 30.5125 19.6042 29.7645L19.5502 29.2729L20.3069 29.2449C20.9833 29.2198 21.1051 29.1912 21.4552 28.975C21.6978 28.8252 21.9393 28.584 22.0894 28.3417L22.3317 27.9504V26.6589V25.3674L22.0894 24.9761C21.9392 24.7337 21.6979 24.4927 21.4552 24.3429C21.117 24.1342 20.9715 24.0971 20.3935 24.0727C19.7508 24.0455 19.7258 24.0374 19.777 23.8728C19.9194 23.4146 20.5885 22.7817 21.0889 22.6321C21.2649 22.5795 21.6525 22.5149 21.9503 22.4887C22.6167 22.4299 22.7721 22.3116 22.7721 21.8628C22.7721 21.316 22.6213 21.2384 21.6345 21.2777C20.9109 21.3064 20.7461 21.3413 20.2849 21.5634C19.6369 21.8756 18.9299 22.5893 18.6249 23.2392L18.408 23.7013V27.2584V30.8155L18.665 31.3399C18.9859 31.9943 19.7052 32.6996 20.3473 32.9895C20.6972 33.1475 20.984 33.2078 21.5218 33.2363C22.398 33.2829 22.9343 33.1703 23.5236 32.8161L23.9732 32.5458V34.1679V35.79L22.7806 38.0813C22.1246 39.3415 21.4904 40.47 21.3712 40.589C21.0294 40.9301 20.8347 41.3888 20.8058 41.9206C20.7808 42.3808 20.7643 42.4154 20.4745 42.6119C20.3069 42.7257 20.0165 42.8785 19.8293 42.9515C19.5253 43.0702 19.489 43.0711 19.489 42.9601C19.489 42.6957 19.0406 41.9074 18.6634 41.5086C17.9152 40.718 17.1074 40.4051 15.9735 40.4668C15.0686 40.5162 14.4951 40.7397 13.9143 41.2696C13.3849 41.7526 13.1392 42.1181 12.8985 42.781C12.7242 43.2612 12.7186 43.2667 12.269 43.4045C12.0196 43.481 11.6922 43.6197 11.5415 43.7128C11.1 43.9851 10.449 44.7271 10.2159 45.2236C10.019 45.643 10 45.768 10 46.6427C10 47.5603 10.0111 47.6247 10.257 48.1263C10.5745 48.7737 11.2923 49.4808 11.9394 49.7835L12.4023 50H29.9789H47.5555L48.0184 49.7835C48.6655 49.4808 49.3833 48.7737 49.7008 48.1263L49.9578 47.6019L49.9789 36.1885L50 24.7751L49.8286 24.3775C49.5103 23.6389 48.8564 23.2326 47.9959 23.2391C47.4839 23.243 46.4304 23.4724 45.8375 23.7092C45.3622 23.8991 45.2212 24.3513 45.5194 24.7297C45.7154 24.9783 45.9949 25.0004 46.5946 24.8145C46.8148 24.7462 47.2377 24.6429 47.5343 24.5851C48.2291 24.4493 48.5425 24.5752 48.6985 25.0524C48.8563 25.5347 48.804 46.9247 48.6442 47.3222C48.3525 48.0472 47.7062 48.6108 46.995 48.7602C46.7202 48.818 41.3084 48.8376 29.7387 48.8226L12.8827 48.801L12.5041 48.6148C12.033 48.3831 11.4623 47.7608 11.3364 47.341C11.2142 46.9339 11.2149 46.3507 11.3381 45.9326C11.4624 45.5108 12.2009 44.7611 12.6425 44.6084C12.8861 44.5241 13.7686 44.4861 16.326 44.4499C19.5538 44.4042 19.7085 44.395 20.1696 44.2228C20.4339 44.1241 20.8236 43.9357 21.0357 43.8043C21.2478 43.6728 21.4405 43.5652 21.4638 43.5652C21.4871 43.5652 21.6019 43.6325 21.7188 43.7147C21.8357 43.7969 22.6697 44.1069 23.5721 44.4035C25.3866 44.9999 25.76 45.0386 26.4268 44.6989C26.838 44.4896 27.288 43.9911 27.4229 43.5957C27.5778 43.1413 27.5497 42.4683 27.3578 42.0357L27.1934 41.6651L27.6052 41.6109C29.4902 41.3628 31.2987 39.9595 32.0623 38.1526L32.278 37.6424L32.3355 38.6244C32.4037 39.7872 32.5616 40.2358 33.0496 40.6529C33.5683 41.096 33.9467 41.1672 35.7844 41.1672C37.0105 41.1672 37.4974 41.1373 37.8166 41.0428C39.2686 40.6122 39.7011 38.7059 38.591 37.6295C38.2133 37.2635 37.7064 37.0905 37.0113 37.0905H36.465V35.2265V33.3626L37.1397 33.2725C37.8349 33.1796 38.4062 32.9491 38.8361 32.5881L39.0679 32.3934L40.0673 34.9453C40.632 36.3873 41.1392 37.5654 41.2334 37.6536C41.4319 37.8398 41.8078 37.8566 42.0462 37.6899C42.415 37.432 42.3798 37.2937 41.1516 34.1742C40.5118 32.5491 39.9884 31.1727 39.9884 31.1154C39.9884 30.9266 41.7259 28.27 42.2496 27.6581C42.5318 27.3284 43.0303 26.8448 43.3574 26.5834C44.0931 25.9956 44.1523 25.9253 44.1523 25.6392C44.1523 25.3116 44.032 25.1297 43.7506 25.0317C43.4187 24.9162 43.1983 25.011 42.5308 25.5561C41.5067 26.3926 40.6046 27.5173 39.4572 29.3886C39.4073 29.47 39.3503 29.5186 39.3305 29.4966C39.2685 29.4276 37.9062 25.933 37.9107 25.8544C37.9131 25.8133 38.0834 25.6717 38.2891 25.5398C38.8394 25.187 39.1356 24.6609 39.1749 23.9664C39.2253 23.0751 38.901 22.4896 38.1025 22.0303C37.8564 21.8888 37.7647 21.7494 37.5119 21.133C37.3472 20.7316 37.133 20.3023 37.0358 20.179C36.2383 19.167 34.5777 19.1962 33.8233 20.2358C33.6953 20.4121 33.5481 20.6847 33.4963 20.8415C33.3633 21.2439 33.4501 22.0108 33.6955 22.6006C33.8094 22.8745 33.9026 23.117 33.9026 23.1395C33.9026 23.162 33.5122 23.3758 33.035 23.6147L32.1674 24.0491L30.7144 22.5962L29.2613 21.1434L29.5634 20.9707C30.4089 20.4874 31.0646 19.6285 31.4223 18.5357C31.6178 17.9385 31.6412 17.9067 32.1199 17.5876C33.0312 16.9801 33.5097 16.1437 33.5671 15.0577C33.6154 14.1436 33.4518 13.6861 32.8688 13.1048C32.3696 12.6068 31.9568 12.4252 31.1332 12.341L30.6279 12.2893L30.4236 11.8726C30.1658 11.3464 29.3923 10.6041 28.8403 10.353C28.4763 10.1874 27.5429 9.97546 27.2964 10.0023C27.2523 10.0072 27.0181 10.0432 26.7759 10.0824ZM26.0952 18.3923C27.0578 18.4823 28.6021 18.4435 29.5861 18.3046C29.8649 18.2652 30.1082 18.2483 30.1268 18.2668C30.1934 18.3333 29.9452 18.8135 29.654 19.1812C29.0254 19.9751 27.9265 20.41 26.9648 20.2456C26.2891 20.13 25.7756 19.8718 25.3218 19.4193C24.9706 19.0691 24.6138 18.505 24.6138 18.3C24.6138 18.2397 24.7037 18.2243 24.8741 18.2552C25.0172 18.2812 25.5667 18.3429 26.0952 18.3923ZM28.9325 22.7451L30.099 23.9073L29.5964 24.3838C29.32 24.6459 29.0661 24.8604 29.0322 24.8604C28.9983 24.8604 28.4768 24.3628 27.8732 23.7549C26.8898 22.7641 26.7759 22.6207 26.7759 22.3737C26.7759 22.059 26.9542 21.7633 27.2048 21.6623C27.6359 21.4886 27.7311 21.5484 28.9325 22.7451ZM25.654 23.1617C25.7803 23.4489 26.2629 23.9836 27.636 25.3569L29.451 27.1723L29.3243 27.4375C29.1187 27.8678 28.7842 28.2112 28.347 28.4407C27.9555 28.6462 27.8744 28.6571 26.5491 28.6833L25.1613 28.7107L25.1929 26.0062C25.2156 24.0555 25.2531 23.2292 25.3273 23.0418C25.3839 22.899 25.4431 22.782 25.4587 22.782C25.4743 22.782 25.5622 22.9529 25.654 23.1617ZM37.66 23.3087C38.0035 23.5972 38.0096 24.0626 37.6739 24.3687C37.5461 24.4852 36.3407 25.1381 34.9953 25.8196C32.5812 27.0424 32.5426 27.0585 32.0448 27.0509C31.3969 27.0412 30.9406 26.8266 30.3954 26.2755L29.9791 25.8548L30.4917 25.3476L31.0043 24.8404L31.3002 25.0656C31.5229 25.2353 31.708 25.299 32.0487 25.3233C32.4948 25.3552 32.5333 25.3397 34.7434 24.2337C35.9766 23.6166 37.0819 23.1094 37.1996 23.1067C37.3189 23.1039 37.5228 23.1934 37.66 23.3087ZM37.6233 28.712L38.4865 30.9249L38.3169 31.1988C38.2237 31.3495 38.0111 31.5669 37.8447 31.6821C37.5507 31.8855 37.4412 31.9177 36.7253 32.0118L36.385 32.0565V30.9509C36.385 30.198 36.3464 29.7158 36.2641 29.4392C36.089 28.8504 35.5597 28.1063 35.0641 27.752L34.6382 27.4476L35.6515 26.9172C36.209 26.6255 36.6864 26.4121 36.7125 26.4429C36.7387 26.4738 37.1486 27.4949 37.6233 28.712ZM31.7422 33.3743C32.2194 33.6206 32.2792 34.1707 31.8962 34.7921C31.5769 35.3101 31.3789 35.8208 31.137 36.7502C30.8721 37.7677 30.5345 38.3752 29.8592 39.0493C29.0797 39.8274 27.9704 40.3678 27.1527 40.3678H26.9226L27.1671 40.068C28.422 38.5303 28.7328 38.1026 29.0069 37.5371C29.4339 36.656 29.595 35.9571 29.6511 34.743L29.6986 33.7145L30.2592 33.5707C30.5675 33.4918 30.9098 33.3903 31.0199 33.3454C31.3042 33.2294 31.4747 33.2362 31.7422 33.3743ZM37.66 38.5764C37.8482 38.7344 37.9064 38.849 37.9064 39.0613C37.9064 39.7901 37.6546 39.8882 35.7844 39.8882C33.9141 39.8882 33.6624 39.7901 33.6624 39.0613C33.6624 38.849 33.7206 38.7344 33.9088 38.5764L34.1551 38.3694H35.7844H37.4137L37.66 38.5764ZM24.4076 41.7289C25.5767 42.1098 25.9215 42.2546 26.0512 42.4192C26.3772 42.8329 26.1624 43.4939 25.6667 43.6025C25.3269 43.677 22.5464 42.7568 22.2909 42.4853C22.0023 42.1787 22.0292 41.7691 22.357 41.4767C22.4985 41.3504 22.685 41.2471 22.7714 41.2471C22.8576 41.2471 23.5939 41.464 24.4076 41.7289ZM39.9312 43.3572C38.8943 43.6937 38.0493 44.5533 37.7033 45.6235L37.5677 46.0432H36.3081C34.8697 46.0432 34.7834 46.0779 34.7834 46.6566C34.7834 47.2836 34.3448 47.2422 41.0032 47.2422C46.6435 47.2422 46.9365 47.2352 47.0627 47.096C47.2456 46.8943 47.2373 46.3458 47.0487 46.1755C46.9257 46.0643 46.7034 46.0432 45.6566 46.0432H44.411L44.2753 45.6235C44.0764 45.0084 43.8227 44.6145 43.3194 44.1393C42.634 43.4922 42.1338 43.2953 41.1094 43.2691C40.5597 43.2551 40.1518 43.2856 39.9312 43.3572ZM26.9084 46.1894C26.7255 46.3912 26.7337 46.9396 26.9223 47.1099C27.0477 47.2233 27.2869 47.2422 28.5915 47.2422C30.3231 47.2422 30.3793 47.223 30.3793 46.6288C30.3793 46.0667 30.3066 46.0432 28.5636 46.0432C27.1902 46.0432 27.0279 46.0575 26.9084 46.1894ZM32.1133 46.1894C31.9304 46.3912 31.9387 46.9396 32.1273 47.1099C32.3294 47.2925 32.8788 47.2843 33.0494 47.096C33.2323 46.8943 33.224 46.3458 33.0355 46.1755C32.8334 45.9929 32.284 46.0012 32.1133 46.1894Z"
+              fill="white" />
+          </svg>
+
+          <div class="flex flex-col gap-[10px] w-[260px]">
+            <h2
+              class="text-[30px] sm:text-[35px] md:text-[40px] xl:text-[44px] leading-10 sm:leading-[45px] md:leading-[50px] xl:leading-[56px] font-bold text-secondary-black">
+              $599<span class="text-body2 font-normal">/night</span>
+            </h2>
+
+            <p class="text-body1 text-secondary-black font-bold">
+              The perfect balance of comfort and adventure
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-[25px] space-y-[10px]">
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Ultra-luxury suite with panoramic views
+            </p>
+          </div>
+
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Private hot tub and deck
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Personal adventure guide
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Chef-prepared gourmet dining
+            </p>
+          </div>
+          <div class="flex justify-start items-center gap-[10px]">
+            <i class="ri-checkbox-circle-fill text[20px] leading-5 text-primary-dark"></i>
+            <p class="text-body2 text-secondary-black">
+              Full spa and wellness services
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-7 xl:mt-10">
+          <a href="pricingPlan.html"
+            class="flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] md:px-5 py-[6px] md:py-2 overflow-hidden rounded-[10px] group">
+            <p class="text-body3 md:text-body2 font-bold text-secondary-white transition-all duration-500 ease-linear">
+              Buy Now
+            </p>
+            <span
+              class="bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+              <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                <path class="fill-primary-dark group-hover:fill-secondary-black"
+                  d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- gallery  -->
+  <div
+    class="pt-[70px] md:pt-[80px] xl:pt-[100px] flex flex-col gap-[30px] md:gap-10 xl:gap-[50px] container overflow-hidden">
+    <div class="">
+      <div data-aos="fade-up" data-aos-offset="500" class="flex justify-center items-center gap-[10px]">
+        <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+        <p class="text-body1 font-bold text-primary-dark">
+          Adventure Gallery
+        </p>
+      </div>
+
+      <div class="mt-[10px]">
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Moments of Outdoor
+        </h1>
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Wonder Captured
+        </h1>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 lg:gap-4 xl:gap-5">
+      <div class="sm:col-span-2 grid grid-cols-1 gap-3 lg:gap-4 xl:gap-5">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 lg:gap-4 xl:gap-5">
+          <div class="group overflow-hidden relative">
+            <a href="assets/images/home2/gallery1.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+              <img src="assets/images/home2/gallery1.png" alt="gallery"
+                class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+            </a>
+          </div>
+
+          <div class="grid grid-row-2 gap-3 lg:gap-4 xl:gap-5">
+            <div class="group overflow-hidden relative">
+              <a href="assets/images/home2/gallery2.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+                <img src="assets/images/home2/gallery2.png" alt="gallery"
+                  class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+              </a>
+            </div>
+
+            <div class="group overflow-hidden relative">
+              <a href="assets/images/home2/gallery4.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+                <img src="assets/images/home2/gallery4.png" alt="gallery"
+                  class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="group overflow-hidden relative">
+          <a href="assets/images/home2/gallery5.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+            <img src="assets/images/home2/gallery5.png" alt="gallery"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+      </div>
+      <div class="grid grid-cols-1 gap-4 xl:gap-5">
+        <div class="group overflow-hidden relative">
+          <a href="assets/images/home2/gallery3.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+            <img src="assets/images/home2/gallery3.png" alt="gallery"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="group overflow-hidden relative">
+          <a href="assets/images/home2/gallery6.png" class="glightbox overflow-hidden" data-gallery="mygallery">
+            <img src="assets/images/home2/gallery6.png" alt="gallery"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- teatimonial  -->
+  <div class="container overflow-hidden">
+    <div
+      class="grid grid-cols-1 xl:grid-cols-2 gap-[50px] pt-[70px] sm:pt-[80px] xl:pt-[100px] items-center xl:px-[92px] overflow-hidden">
+      <div>
+        <img src="assets/images/home2/testimonial.png" alt="img" class="w-[288px] sm:w-[600px] xl:w-full" />
+      </div>
+
+      <div>
+        <div class="flex justify-start items-center gap-[10px]">
+          <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+          <p class="text-body1 font-bold text-primary-dark">
+            Client’s Review
+          </p>
+        </div>
+
+        <div class="mt-[10px]">
+          <h1 data-cursor="-opaque"
+            class="headline text-[26px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-left">
+            Guest Experiences That Inspire Adventure
+          </h1>
+        </div>
+
+        <div class="swiper testimonial2-slider w-full mt-5 lg:mt-[30px] overflow-hidden">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="flex flex-col gap-3 sm:gap-5">
+                <p class="text-body2 text-secondary-black">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
+                  massa mi. Aliquam in hendrerit urna. Pellentesque sit amet
+                  sapien fringilla, mattis ligula consectetur, ultrices
+                  mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet
+                  augue. Vestibulum auctor ornare leo, non suscipit.
+                </p>
+              </div>
+              <div class="flex justify-start items-center gap-[10px] mt-5">
+                <img src="../assets/images/testimonialprofile1.svg" alt="profile" class="size-[50px]" />
+                <div class="  ">
+                  <h4 class="text-[20px] leading-7 font-bold text-secondary-black">
+                    Sarah Johnson
+                  </h4>
+                  <p class="text-body1 text-primary-dark">Member</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="flex flex-col gap-3 sm:gap-5">
+                <p class="text-body2 text-secondary-black">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
+                  massa mi. Aliquam in hendrerit urna. Pellentesque sit amet
+                  sapien fringilla, mattis ligula consectetur, ultrices
+                  mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet
+                  augue. Vestibulum auctor ornare leo, non suscipit.
+                </p>
+              </div>
+              <div class="flex justify-start items-center gap-[10px] mt-5">
+                <img src="../assets/images/testimonialprofile2.svg" alt="profile" class="size-[50px]" />
+                <div class="  ">
+                  <h4 class="text-[20px] leading-7 font-bold text-secondary-black">
+                    Daniel Foster
+                  </h4>
+                  <p class="text-body1 text-primary-dark">Member</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="flex flex-col gap-3 sm:gap-5">
+                <p class="text-body2 text-secondary-black">
+                  Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
+                  massa mi. Aliquam in hendrerit urna. Pellentesque sit amet
+                  sapien fringilla, mattis ligula consectetur, ultrices
+                  mauris. Maecenas vitae mattis tellus. Nullam quis imperdiet
+                  augue. Vestibulum auctor ornare leo, non suscipit.
+                </p>
+              </div>
+              <div class="flex justify-start items-center gap-[10px] mt-5">
+                <img src="../assets/images/testimonialprofile3.svg" alt="profile" class="size-[50px]" />
+                <div class="  ">
+                  <h4 class="text-[20px] leading-7 font-bold text-secondary-black">
+                    Michael Roberts
+                  </h4>
+                  <p class="text-body1 text-primary-dark">Member</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative flex items-center gap-4 sm:gap-5 mt-5 sm:mt-7 xl:mt-10">
+          <div
+            class="testimonial2-prev cursor-pointer py-[9px] md:py-[12.5px] px-[5.5px] md:px-[9px] bg-primary-dark hover:bg-secondary-black rounded-lg md:rounded-[15px] text-center transition-all duration-500 ease-linear">
+            <svg class="w-[22px]    h-[15px]   " viewBox="0 0 27 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M1.25 10.25L10.25 19.25M1.25 10.25L10.25 1.25M1.25 10.25L17 10.25M25.25 10.25L21.5 10.25"
+                stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div
+            class="testimonial2-next cursor-pointer py-[9px] md:py-[12.5px] px-[5.5px] md:px-[9px] bg-primary-dark hover:bg-secondary-black rounded-lg md:rounded-[15px] text-center transition-all duration-500 ease-linear">
+            <svg class="w-[22px]    h-[15px]   " viewBox="0 0 27 21" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M25.25 10.25L16.25 19.25M25.25 10.25L16.25 1.25M25.25 10.25L9.5 10.25M1.25 10.25L5 10.25"
+                stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- blog -->
+  <div
+    class="py-[70px] md:py-[80px] xl:py-[100px] flex flex-col gap-[30px] md:gap-10 xl:gap-[50px] container overflow-hidden">
+    <div class="">
+      <div data-aos="fade-up" data-aos-offset="500" class="flex justify-center items-center gap-[10px]">
+        <img src="assets/images/subicon.svg" alt="icon" class="w-[37px]" />
+        <p class="text-body1 font-bold text-primary-dark">Adventure Tips</p>
+      </div>
+
+      <div class="mt-[10px]">
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Journey Beyond Ordinary Outdoor
+        </h1>
+        <h1 data-cursor="-opaque"
+          class="headline text-[27px] sm:text-[38px] lg:text-[44px] leading-8 sm:leading-[48px] lg:leading-[56px] font-bold text-center">
+          Experiences
+        </h1>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-end gap-5">
+      <div data-aos="flip-left" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px] relative">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog1.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+
+          <p
+            class="text-body2 text-secondary-white py-[5px] px-[15px] bg-primary-dark rounded-r-[10px] absolute top-5 left-0">
+            Adventure Tips
+          </p>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <h5 class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black">
+            Essential Gear for Your First Glamping Adventure
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit.
+          </p>
+
+          <div class="flex justify-start items-start">
+            <a href="blogDetail.html"
+              class="mt-5 flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] py-[6px] overflow-hidden rounded-[10px] group">
+              <p class="text-body3 font-bold text-secondary-white transition-all duration-500 ease-linear">
+                Read More
+              </p>
+              <span
+                class="bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+                <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                  viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="flip-right" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px] relative">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog2.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+
+          <p
+            class="text-body2 text-secondary-white py-[5px] px-[15px] bg-primary-dark rounded-r-[10px] absolute top-5 left-0">
+            Photography
+          </p>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <h5 class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black">
+            Capturing Perfect Moments: Photography Tips
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit.
+          </p>
+
+          <div class="flex justify-start items-start">
+            <a href="blogDetail.html"
+              class="mt-5 flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] py-[6px] overflow-hidden rounded-[10px] group">
+              <p class="text-body3 font-bold text-secondary-white transition-all duration-500 ease-linear">
+                Read More
+              </p>
+              <span
+                class="bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+                <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                  viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div data-aos="flip-left" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px] relative">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog3.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+
+          <p
+            class="text-body2 text-secondary-white py-[5px] px-[15px] bg-primary-dark rounded-r-[10px] absolute top-5 left-0">
+            Sustainability
+          </p>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <h5 class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black">
+            Sustainable Adventures: How to Travel Responsibly
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit.
+          </p>
+
+          <div class="flex justify-start items-start">
+            <a href="blogDetail.html"
+              class="mt-5 flex justify-center gap-[10px] items-center bg-primary-dark font-bold isolation-auto before:absolute before:w-full before:transition-all before:duration-700 before:hover:w-full before:-left-full before:hover:left-0 before:rounded-full before:bg-secondary-black before:-z-10 before:aspect-square before:hover:scale-150 before:hover:duration-700 relative z-10 px-[18px] py-[6px] overflow-hidden rounded-[10px] group">
+              <p class="text-body3 font-bold text-secondary-white transition-all duration-500 ease-linear">
+                Read More
+              </p>
+              <span
+                class="bg-secondary-white p-[6px] rounded-md inline-flex items-center justify-center transition-all duration-500 ease-linear">
+                <svg class="group-hover:rotate-45 transition-all duration-500 ease-linear" width="14" height="14"
+                  viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M4.30515 1.85554C4.07428 1.62468 3.95558 1.26693 4.0127 0.974053C4.0639 0.711139 4.32099 0.420527 4.5577 0.35781C4.68835 0.323195 5.77626 0.266887 9.52029 0.100892C10.0102 0.0791683 10.84 0.041691 11.3641 0.0175989C11.8882 -0.00649361 12.4093 -0.00558459 12.5221 0.0196594C12.6465 0.0475538 12.8061 0.132018 12.928 0.234732C13.3097 0.556319 13.3241 0.668739 13.2348 2.62726C13.1535 4.41261 13.0656 6.39279 13.0063 7.77333C12.9677 8.67279 12.9296 8.84481 12.7233 9.05111C12.2568 9.51757 11.3899 9.24421 11.1822 8.56517C11.1441 8.44062 11.1262 8.05296 11.1425 7.70376C11.1868 6.75397 11.2351 5.68447 11.2659 4.96975C11.2811 4.6194 11.3053 4.12921 11.3199 3.88051C11.3345 3.63181 11.3348 3.41526 11.3205 3.39935C11.3063 3.38343 9.88735 4.76876 8.16737 6.47784L6.22445 8.40096L5.99152 8.43518C5.38455 8.52441 4.75684 7.89671 4.84604 7.28969L4.88025 7.05676L6.81401 5.08567L9.93213 1.93021L9.73488 1.94845C9.62639 1.95852 8.52015 2.01352 7.27655 2.07072C4.81067 2.18417 4.61999 2.17038 4.30515 1.85554Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M0.151888 12.8653C0.00661462 12.6286 -0.0470884 12.1887 0.046699 12.0043C0.151374 11.7985 1.08782 10.8649 1.27425 10.7803C1.68028 10.596 2.23198 10.7873 2.4852 11.2001C2.63696 11.4475 2.68289 11.877 2.57964 12.0831C2.5293 12.1836 2.22463 12.5096 1.77008 12.9493C1.38486 13.3111 1.36337 13.3278 1.15527 13.3548C0.775564 13.404 0.357042 13.1998 0.151888 12.8653Z" />
+                  <path class="fill-primary-dark group-hover:fill-secondary-black"
+                    d="M2.5492 10.732C2.31889 10.5017 2.20855 10.0439 2.30761 9.7297C2.36539 9.54653 2.44834 9.45126 3.01715 8.90015C3.74034 8.19616 3.76612 8.17575 3.96728 8.14971C4.3176 8.10437 4.5628 8.19149 4.82626 8.45495C5.11627 8.74496 5.2123 9.05728 5.11389 9.39048C5.05263 9.59788 4.99304 9.66972 4.34257 10.3202C3.65343 11.0093 3.57299 11.0597 3.1792 11.0113C2.97063 10.9857 2.66928 10.8521 2.5492 10.732Z" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{>partials/footer2}} {{> partials/back-to-top}} {{>
+  partials/vendor-scripts}}
+
+  <script type="module" src="assets/js/searchbar.js"></script>
+
+  <script>
+    // active bg
+    document.addEventListener("DOMContentLoaded", function () {
+      const layout = document.querySelector(".destination-layout");
+      const items = layout.querySelectorAll(".destination-item-inner");
+      const images = layout.querySelectorAll(".destination-process-img");
+
+      let activeIndex = 1;
+
+      function activateItem(index) {
+        items.forEach((item) => {
+          item.classList.remove("active-item");
+        });
+
+        images.forEach((img) => img.classList.add("opacity-0"));
+
+        const currentItem = layout.querySelector(`[data-index="${index}"]`);
+        const currentImage = layout.querySelector(`.img-${index}`);
+
+        if (currentItem) currentItem.classList.add("active-item");
+        if (currentImage) currentImage.classList.remove("opacity-0");
+      }
+
+      items.forEach((item) => {
+        item.addEventListener("mouseenter", function () {
+          const index = this.dataset.index;
+          activeIndex = index;
+          activateItem(index);
+        });
+      });
+
+      layout.addEventListener("mouseleave", function () {
+        activateItem(activeIndex);
+      });
+
+      activateItem(activeIndex);
+    });
+
+    // active-icon
+    document.addEventListener("DOMContentLoaded", () => {
+      const wrappers = document.querySelectorAll(".destination-icon-wrapper");
+
+      let activeItem = null;
+      wrappers.forEach((wrap) => {
+        wrap.addEventListener("mouseenter", function () {
+          wrappers.forEach((wrap) => wrap.classList.remove("active"));
+          this.classList.add("active");
+
+          activeItem = this;
+        });
+      });
+
+      const layout = document.querySelector(".destination-layout");
+      layout.addEventListener("mouseleave", () => {
+        if (activeItem) {
+          wrappers.forEach((w) => w.classList.remove("active"));
+          activeItem.classList.add("active");
+        }
+      });
+    });
+  </script>
+
+  <script src="/assets/js/counter.js" defer></script>
+
+</body>
+
+</html>

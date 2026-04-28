@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-mode="light" dir="ltr">
+
+<head>
+  {{> partials/title-meta title="FAQ" }} {{> partials/head-css }}
+</head>
+
+<body class="overflow-hidden">
+  {{> partials/header}} {{> partials/loader}}
+
+  <div
+    class="bg-[url('/assets/images/breadcrumb-img/faq.png')] bg-bottom bg-cover bg-no-repeat pt-[150px] sm:pt-[219px] pb-[80px] sm:pb-[139px] overflow-hidden">
+    <div class="flex flex-col justify-center items-center gap-1 sm:gap-[10px]">
+      <h2 data-cursor="-opaque"
+        class="text-[30px] sm:text-[40px] lg:text-[44px] leading-[30px] sm:leading-[56px] font-bold text-secondary-white">
+        Faq
+      </h2>
+      <div class="flex justify-center items-center gap-[10px]">
+        <a href="index.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Home</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="#" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Pages</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="faq.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Faq</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container py-[70px] sm:py-[80px] xl:py-[100px] grid grid-cols-1 xl:grid-cols-2 gap-5 overflow-hidden">
+    <div class="hs-accordion-group flex flex-col gap-[15px] sm:gap-[20px]">
+      <div data-aos="fade-up" data-aos-duration="1200"
+        class="hs-accordion active border border-primary-dark rounded-[15px] sm:rounded-[30px]"
+        id="hs-basic-with-title-and-arrow-stretched-heading-one">
+        <button
+          class="hs-accordion-toggle inline-flex items-center text-left gap-2 sm:gap-0  justify-between w-full rounded-[15px] sm:rounded-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5 text-body1 font-bold text-secondary-black hs-accordion-active:text-secondary-white hs-accordion-active:bg-primary-dark hs-accordion-active:rounded-bl-none hs-accordion-active:rounded-br-none"
+          aria-expanded="true" aria-controls="hs-basic-with-title-and-arrow-stretched-collapse-one">
+          What experience level do I need to start training?
+
+          <svg class="hs-accordion-active:block hidden size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M15.252 18.6959C15.4488 18.8906 15.7155 19 15.9935 19C16.2716 19 16.5383 18.8906 16.735 18.6959L20.6928 14.7751C20.8896 14.58 21.0001 14.3155 21 14.0397C20.9999 13.7639 20.8893 13.4994 20.6925 13.3044C20.4956 13.1094 20.2287 12.9999 19.9504 13C19.6721 13.0001 19.4052 13.1097 19.2085 13.3048L15.9935 16.4908L12.7786 13.3048C12.5808 13.1152 12.3158 13.0103 12.0406 13.0126C11.7655 13.0148 11.5023 13.124 11.3077 13.3167C11.113 13.5094 11.0026 13.7702 11 14.0428C10.9975 14.3155 11.1032 14.5782 11.2942 14.7744L15.2513 18.6966L15.252 18.6959Z"
+              fill="black" />
+          </svg>
+
+          <svg class="hs-accordion-active:hidden block size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.6959 16.748C18.8906 16.5512 19 16.2845 19 16.0065C19 15.7284 18.8906 15.4617 18.6959 15.265L14.7751 11.3072C14.58 11.1104 14.3155 10.9999 14.0397 11C13.7639 11.0001 13.4994 11.1107 13.3044 11.3075C13.1094 11.5044 12.9999 11.7713 13 12.0496C13.0001 12.3279 13.1097 12.5948 13.3048 12.7915L16.4908 16.0065L13.3048 19.2214C13.1152 19.4192 13.0103 19.6842 13.0126 19.9594C13.0148 20.2345 13.124 20.4977 13.3167 20.6923C13.5094 20.887 13.7702 20.9974 14.0428 21C14.3155 21.0025 14.5782 20.8968 14.7744 20.7058L18.6966 16.7487L18.6959 16.748Z"
+              fill="white" />
+          </svg>
+        </button>
+        <div id="hs-basic-with-title-and-arrow-stretched-collapse-one"
+          class="hs-accordion-content w-full overflow-hidden transition-[height] duration-300" role="region"
+          aria-labelledby="hs-basic-with-title-and-arrow-stretched-heading-one">
+          <p class="text-secondary-black rounded-bl-[30px] rounded-br-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus..
+          </p>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="1200"
+        class="hs-accordion border border-primary-dark  rounded-[15px] sm:rounded-[30px]"
+        id="hs-basic-with-title-and-arrow-stretched-heading-two">
+        <button
+          class="hs-accordion-toggle inline-flex items-center text-left gap-4 sm:gap-0  justify-between w-full  rounded-[15px] sm:rounded-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5 text-body1 font-bold text-secondary-black hs-accordion-active:text-secondary-white hs-accordion-active:bg-primary-dark hs-accordion-active:rounded-bl-none hs-accordion-active:rounded-br-none"
+          aria-expanded="true" aria-controls="hs-basic-with-title-and-arrow-stretched-collapse-two">
+          Is WiFi available throughout the campsite?
+
+          <svg class="hs-accordion-active:block hidden size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M15.252 18.6959C15.4488 18.8906 15.7155 19 15.9935 19C16.2716 19 16.5383 18.8906 16.735 18.6959L20.6928 14.7751C20.8896 14.58 21.0001 14.3155 21 14.0397C20.9999 13.7639 20.8893 13.4994 20.6925 13.3044C20.4956 13.1094 20.2287 12.9999 19.9504 13C19.6721 13.0001 19.4052 13.1097 19.2085 13.3048L15.9935 16.4908L12.7786 13.3048C12.5808 13.1152 12.3158 13.0103 12.0406 13.0126C11.7655 13.0148 11.5023 13.124 11.3077 13.3167C11.113 13.5094 11.0026 13.7702 11 14.0428C10.9975 14.3155 11.1032 14.5782 11.2942 14.7744L15.2513 18.6966L15.252 18.6959Z"
+              fill="black" />
+          </svg>
+
+          <svg class="hs-accordion-active:hidden block size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.6959 16.748C18.8906 16.5512 19 16.2845 19 16.0065C19 15.7284 18.8906 15.4617 18.6959 15.265L14.7751 11.3072C14.58 11.1104 14.3155 10.9999 14.0397 11C13.7639 11.0001 13.4994 11.1107 13.3044 11.3075C13.1094 11.5044 12.9999 11.7713 13 12.0496C13.0001 12.3279 13.1097 12.5948 13.3048 12.7915L16.4908 16.0065L13.3048 19.2214C13.1152 19.4192 13.0103 19.6842 13.0126 19.9594C13.0148 20.2345 13.124 20.4977 13.3167 20.6923C13.5094 20.887 13.7702 20.9974 14.0428 21C14.3155 21.0025 14.5782 20.8968 14.7744 20.7058L18.6966 16.7487L18.6959 16.748Z"
+              fill="white" />
+          </svg>
+        </button>
+        <div id="hs-basic-with-title-and-arrow-stretched-collapse-two"
+          class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"
+          aria-labelledby="hs-basic-with-title-and-arrow-stretched-heading-two">
+          <p class="text-secondary-black rounded-bl-[30px] rounded-br-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus..
+          </p>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="1200"
+        class="hs-accordion border border-primary-dark  rounded-[15px] sm:rounded-[30px]"
+        id="hs-basic-with-title-and-arrow-stretched-heading-three">
+        <button
+          class="hs-accordion-toggle inline-flex items-center text-left gap-2 sm:gap-0  justify-between w-full  rounded-[15px] sm:rounded-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5 text-body1 font-bold text-secondary-black hs-accordion-active:text-secondary-white hs-accordion-active:bg-primary-dark hs-accordion-active:rounded-bl-none hs-accordion-active:rounded-br-none"
+          aria-expanded="true" aria-controls="hs-basic-with-title-and-arrow-stretched-collapse-three">
+          Are bathroom and shower facilities provided onsite?
+
+          <svg class="hs-accordion-active:block hidden size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M15.252 18.6959C15.4488 18.8906 15.7155 19 15.9935 19C16.2716 19 16.5383 18.8906 16.735 18.6959L20.6928 14.7751C20.8896 14.58 21.0001 14.3155 21 14.0397C20.9999 13.7639 20.8893 13.4994 20.6925 13.3044C20.4956 13.1094 20.2287 12.9999 19.9504 13C19.6721 13.0001 19.4052 13.1097 19.2085 13.3048L15.9935 16.4908L12.7786 13.3048C12.5808 13.1152 12.3158 13.0103 12.0406 13.0126C11.7655 13.0148 11.5023 13.124 11.3077 13.3167C11.113 13.5094 11.0026 13.7702 11 14.0428C10.9975 14.3155 11.1032 14.5782 11.2942 14.7744L15.2513 18.6966L15.252 18.6959Z"
+              fill="black" />
+          </svg>
+
+          <svg class="hs-accordion-active:hidden block size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.6959 16.748C18.8906 16.5512 19 16.2845 19 16.0065C19 15.7284 18.8906 15.4617 18.6959 15.265L14.7751 11.3072C14.58 11.1104 14.3155 10.9999 14.0397 11C13.7639 11.0001 13.4994 11.1107 13.3044 11.3075C13.1094 11.5044 12.9999 11.7713 13 12.0496C13.0001 12.3279 13.1097 12.5948 13.3048 12.7915L16.4908 16.0065L13.3048 19.2214C13.1152 19.4192 13.0103 19.6842 13.0126 19.9594C13.0148 20.2345 13.124 20.4977 13.3167 20.6923C13.5094 20.887 13.7702 20.9974 14.0428 21C14.3155 21.0025 14.5782 20.8968 14.7744 20.7058L18.6966 16.7487L18.6959 16.748Z"
+              fill="white" />
+          </svg>
+        </button>
+        <div id="hs-basic-with-title-and-arrow-stretched-collapse-three"
+          class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"
+          aria-labelledby="hs-basic-with-title-and-arrow-stretched-heading-three">
+          <p class="text-secondary-black rounded-bl-[30px] rounded-br-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus..
+          </p>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="1200"
+        class="hs-accordion border border-primary-dark  rounded-[15px] sm:rounded-[30px]"
+        id="hs-basic-with-title-and-arrow-stretched-heading-four">
+        <button
+          class="hs-accordion-toggle inline-flex items-center text-left gap-2 sm:gap-0  justify-between w-full  rounded-[15px] sm:rounded-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5 text-body1 font-bold text-secondary-black hs-accordion-active:text-secondary-white hs-accordion-active:bg-primary-dark hs-accordion-active:rounded-bl-none hs-accordion-active:rounded-br-none"
+          aria-expanded="true" aria-controls="hs-basic-with-title-and-arrow-stretched-collapse-four">
+          What types of accommodation do you offer?
+
+          <svg class="hs-accordion-active:block hidden size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M15.252 18.6959C15.4488 18.8906 15.7155 19 15.9935 19C16.2716 19 16.5383 18.8906 16.735 18.6959L20.6928 14.7751C20.8896 14.58 21.0001 14.3155 21 14.0397C20.9999 13.7639 20.8893 13.4994 20.6925 13.3044C20.4956 13.1094 20.2287 12.9999 19.9504 13C19.6721 13.0001 19.4052 13.1097 19.2085 13.3048L15.9935 16.4908L12.7786 13.3048C12.5808 13.1152 12.3158 13.0103 12.0406 13.0126C11.7655 13.0148 11.5023 13.124 11.3077 13.3167C11.113 13.5094 11.0026 13.7702 11 14.0428C10.9975 14.3155 11.1032 14.5782 11.2942 14.7744L15.2513 18.6966L15.252 18.6959Z"
+              fill="black" />
+          </svg>
+
+          <svg class="hs-accordion-active:hidden block size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.6959 16.748C18.8906 16.5512 19 16.2845 19 16.0065C19 15.7284 18.8906 15.4617 18.6959 15.265L14.7751 11.3072C14.58 11.1104 14.3155 10.9999 14.0397 11C13.7639 11.0001 13.4994 11.1107 13.3044 11.3075C13.1094 11.5044 12.9999 11.7713 13 12.0496C13.0001 12.3279 13.1097 12.5948 13.3048 12.7915L16.4908 16.0065L13.3048 19.2214C13.1152 19.4192 13.0103 19.6842 13.0126 19.9594C13.0148 20.2345 13.124 20.4977 13.3167 20.6923C13.5094 20.887 13.7702 20.9974 14.0428 21C14.3155 21.0025 14.5782 20.8968 14.7744 20.7058L18.6966 16.7487L18.6959 16.748Z"
+              fill="white" />
+          </svg>
+        </button>
+        <div id="hs-basic-with-title-and-arrow-stretched-collapse-four"
+          class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"
+          aria-labelledby="hs-basic-with-title-and-arrow-stretched-heading-four">
+          <p class="text-secondary-black rounded-bl-[30px] rounded-br-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus..
+          </p>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="1200"
+        class="hs-accordion border border-primary-dark  rounded-[15px] sm:rounded-[30px]"
+        id="hs-basic-with-title-and-arrow-stretched-heading-five">
+        <button
+          class="hs-accordion-toggle inline-flex items-center text-left gap-2 sm:gap-0  justify-between w-full  rounded-[15px] sm:rounded-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5 text-body1 font-bold text-secondary-black hs-accordion-active:text-secondary-white hs-accordion-active:bg-primary-dark hs-accordion-active:rounded-bl-none hs-accordion-active:rounded-br-none"
+          aria-expanded="true" aria-controls="hs-basic-with-title-and-arrow-stretched-collapse-five">
+          What outdoor activities are available at your resort?
+
+          <svg class="hs-accordion-active:block hidden size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="white" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M15.252 18.6959C15.4488 18.8906 15.7155 19 15.9935 19C16.2716 19 16.5383 18.8906 16.735 18.6959L20.6928 14.7751C20.8896 14.58 21.0001 14.3155 21 14.0397C20.9999 13.7639 20.8893 13.4994 20.6925 13.3044C20.4956 13.1094 20.2287 12.9999 19.9504 13C19.6721 13.0001 19.4052 13.1097 19.2085 13.3048L15.9935 16.4908L12.7786 13.3048C12.5808 13.1152 12.3158 13.0103 12.0406 13.0126C11.7655 13.0148 11.5023 13.124 11.3077 13.3167C11.113 13.5094 11.0026 13.7702 11 14.0428C10.9975 14.3155 11.1032 14.5782 11.2942 14.7744L15.2513 18.6966L15.252 18.6959Z"
+              fill="black" />
+          </svg>
+
+          <svg class="hs-accordion-active:hidden block size-7 sm:size-8" viewBox="0 0 32 32" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="16" fill="#84994F" />
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M18.6959 16.748C18.8906 16.5512 19 16.2845 19 16.0065C19 15.7284 18.8906 15.4617 18.6959 15.265L14.7751 11.3072C14.58 11.1104 14.3155 10.9999 14.0397 11C13.7639 11.0001 13.4994 11.1107 13.3044 11.3075C13.1094 11.5044 12.9999 11.7713 13 12.0496C13.0001 12.3279 13.1097 12.5948 13.3048 12.7915L16.4908 16.0065L13.3048 19.2214C13.1152 19.4192 13.0103 19.6842 13.0126 19.9594C13.0148 20.2345 13.124 20.4977 13.3167 20.6923C13.5094 20.887 13.7702 20.9974 14.0428 21C14.3155 21.0025 14.5782 20.8968 14.7744 20.7058L18.6966 16.7487L18.6959 16.748Z"
+              fill="white" />
+          </svg>
+        </button>
+        <div id="hs-basic-with-title-and-arrow-stretched-collapse-five"
+          class="hs-accordion-content hidden w-full overflow-hidden transition-[height] duration-300" role="region"
+          aria-labelledby="hs-basic-with-title-and-arrow-stretched-heading-five">
+          <p class="text-secondary-black rounded-bl-[30px] rounded-br-[30px] py-[10px] sm:py-[15px] px-[10px] sm:px-5">
+            Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa
+            mi. Aliquam in hendrerit urna. Pellentesque sit amet sapien
+            fringilla, mattis ligula consectetur, ultrices mauris. Maecenas
+            vitae mattis tellus..
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <img src="./assets/images/faq.png" alt="faq" class="hidden xl:block w-full image-anim" />
+  </div>
+
+  {{>partials/footer}} {{> partials/back-to-top}} {{>
+  partials/vendor-scripts}}
+</body>
+
+</html>
