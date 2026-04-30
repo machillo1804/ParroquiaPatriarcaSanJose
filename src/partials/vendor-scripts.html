@@ -1,0 +1,47 @@
+<!-- loader js -->
+<script type="module" src="assets/js/loader.js"></script>
+<script type="module" src="assets/js/header.js"></script>
+<script type="module" src="assets/js/cursor.js"></script>
+
+<!-- Include Alpine.js CDN -->
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@2.8.2/dist/alpine.min.js" defer></script>
+
+<!-- preline js -->
+
+<script src="https://cdn.jsdelivr.net/npm/preline@latest/dist/preline.js"></script>
+
+<!-- main js -->
+<script type="module" src="/assets/js/main.js"></script>
+
+<!-- swiper js  -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+<!-- aos  -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+
+<!-- glightbox  -->
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+<!-- magic cursoe  -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (typeof HSStaticMethods !== 'undefined') {
+      HSStaticMethods.autoInit();
+    }
+  });
+
+  const lightbox = GLightbox({
+    selector: '.glightbox'
+  });
+
+</script>
+
+
+
+<div class="cb-cursor" style="translate: none; rotate: none; scale: none; transform: translate3d(872px, 495px, 0px);">
+  <div class="cb-cursor-text"> View</div>
+</div>

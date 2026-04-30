@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-mode="light" dir="ltr">
+
+<head>
+  {{> partials/title-meta title="Blog" }} {{> partials/head-css }}
+</head>
+
+<body class="overflow-hidden">
+  {{> partials/header}} {{> partials/loader}}
+
+  <div
+    class="bg-[url('/assets/images/breadcrumb-img/blog.png')] bg-center bg-cover bg-no-repeat pt-[150px] sm:pt-[219px] pb-[80px] sm:pb-[139px] overflow-hidden">
+    <div class="flex flex-col justify-center items-center gap-1 sm:gap-[10px]">
+      <h2 data-cursor="-opaque"
+        class="text-[30px] sm:text-[40px] lg:text-[44px] leading-[30px] sm:leading-[56px] font-bold text-secondary-white">
+        Blog
+      </h2>
+      <div class="flex justify-center items-center gap-[10px]">
+        <a href="index.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Home</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="blog.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Blog</p>
+        </a>
+        <img src="./assets/images/breadcrumb-img/renderBtn.svg" alt="render" />
+        <a href="blog.html" class="text-body2 sm:text-body1 text-secondary-white">
+          <p>Blog</p>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="container py-[70px] sm:py-[80px] xl:py-[100px] overflow-hidden">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 items-end gap-5">
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog1.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Adventure Tips
+              </p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Mark Jhon
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Essential Gear for Your First Glamping Adventure
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href=""
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog2.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Photography
+              </p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Will jakes
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Capturing Perfect Moments: Photography Tips
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href=""
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blog.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog3.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Sustainability
+              </p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Will jakes
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Sustainable Adventures: How to Travel Responsibly
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href=""
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blogDetail.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog4.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">Luxury</p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Mark Jhon
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Sustainable Luxury: How We're Protecting the Wild
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href="blogDetail.html"
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blogDetail.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog5.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Camping
+              </p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Will jakes
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Preparing for Your First Luxury Wilderness Adventure
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href="blogDetail.html"
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div data-aos="fade-up" data-aos-offset="500"
+        class="w-[288px] sm:w-full mx-auto sm:mx-0 bg-secondary-white rounded-b-[20px] group">
+        <div class="w-full overflow-hidden rounded-t-[20px]">
+          <a href="blogDetail.html" data-cursor-text="View">
+            <img src="assets/images/blog/blog6.png" alt="blog"
+              class="w-full group-hover:scale-110 transition-all duration-500 ease-linear" />
+          </a>
+        </div>
+        <div class="py-4 xl:py-5 px-[15px]">
+          <div class="flex justify-start items-center gap-[10px] sm:gap-[30px]">
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-price-tag-3-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">Dining</p>
+            </div>
+            <div class="flex justify-start items-center gap-1 sm:gap-[10px]">
+              <i class="ri-user-fill text-[15px] text-primary-dark"></i>
+              <p class="text-body2 text-secondary-black capitalize">
+                Will jakes
+              </p>
+            </div>
+          </div>
+          <h5
+            class="text-[19px] xl:text-[24px] leading-7 xl:leading-8 font-bold text-secondary-black mt-[10px] sm:mt-[15px]">
+            Gourmet Under the Stars: Culinary Adventures
+          </h5>
+          <p class="text-body1 sm:text-body2 text-secondary-black">
+            Aliquam in hendrerit urna. Pellentesque sit amet sapien fringilla,
+            mattis ligula consectetur, ultrices mauris. Maecenas vitae mattis
+            tellus..
+          </p>
+
+          <a href="blogDetail.html"
+            class="theme2-btn py-[6px] px-[16px] rounded-[30px] inline-flex gap-5 items-center mt-5 xl:mt-[30px]">
+            <p class="text-body3 font-bold">Read More</p>
+            <svg width="17" height="17" viewBox="0 0 17 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path fill-rule="evenodd" clip-rule="evenodd"
+                d="M7.20332 0.0589569C5.47576 0.340429 3.92194 1.10997 2.67615 2.30113C1.10006 3.80807 0.226197 5.6277 0.0295391 7.81216C-0.129428 9.57741 0.359991 11.5483 1.33441 13.0674C4.0851 17.3557 9.91392 18.2978 13.8792 15.0952C15.5532 13.7432 16.6437 11.7771 16.9595 9.54156C16.9983 9.26723 17.0098 8.78475 16.9915 8.20635C16.9475 6.81886 16.7233 5.92253 16.1097 4.68161C15.6822 3.81716 15.2192 3.174 14.5196 2.47312C13.2951 1.24632 11.9382 0.516215 10.128 0.110003C9.59895 -0.00867642 7.81011 -0.0399513 7.20332 0.0589569ZM12.2729 6.05343C11.158 4.93976 10.7714 4.58485 10.5822 4.50125C10.3159 4.3836 9.74474 4.32644 9.49419 4.39238C9.00744 4.52046 8.6109 4.84414 8.38994 5.29364C8.24759 5.58318 8.22682 5.68425 8.20077 6.2136L8.17154 6.80834L6.19199 6.82338C4.21884 6.83843 4.21161 6.83889 3.98162 6.96086C3.57026 7.17901 3.37733 7.36825 3.20139 7.72614C3.05094 8.03221 3.03294 8.11556 3.03294 8.50642C3.03294 8.91196 3.04639 8.96845 3.21648 9.27781C3.33792 9.49873 3.48534 9.67652 3.65236 9.80362C4.10219 10.146 4.13885 10.1508 6.26511 10.1508H8.17133L8.2002 10.7381C8.23472 11.4394 8.3783 11.8281 8.7191 12.1427C9.08037 12.4761 9.37584 12.5902 9.87879 12.5902C10.5846 12.5902 10.6446 12.548 12.2894 10.8985C13.9094 9.27375 14.0039 9.14054 14.0023 8.48182C14.0007 7.81046 13.9238 7.70252 12.2729 6.05343Z"
+                class="theme2-icon" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex justify-center items-center gap-3 sm:gap-5 mt-[30px]">
+      <button
+        class="rounded-full bg-primary-dark hover:bg-primary-light text-secondary-white hover:text-primary-dark w-[35px] sm:w-[40px] h-[35px] sm:h-[40px] text-center transition duration-300 ease-in-out">
+        <i
+          class="ri-arrow-left-s-line text-[16px] sm:text-[20px] leading-[35px] sm:leading-[40px] font-semibold transition duration-300 ease-in-out"></i>
+      </button>
+      <button
+        class="rounded-full bg-primary-dark hover:bg-primary-light text-secondary-white hover:text-primary-dark w-[35px] sm:w-[40px] h-[35px] sm:h-[40px] text-center text-[16px] sm:text-[20px] leading-[35px] sm:leading-[40px] font-semibold transition duration-300 ease-in-out">
+        01
+      </button>
+      <button
+        class="rounded-full bg-primary-dark hover:bg-primary-light text-secondary-white hover:text-primary-dark w-[35px] sm:w-[40px] h-[35px] sm:h-[40px] text-center text-[16px] sm:text-[20px] leading-[35px] sm:leading-[40px] font-semibold transition duration-300 ease-in-out">
+        02
+      </button>
+      <button
+        class="rounded-full bg-primary-dark hover:bg-primary-light text-secondary-white hover:text-primary-dark w-[35px] sm:w-[40px] h-[35px] sm:h-[40px] text-center transition duration-300 ease-in-out">
+        <i
+          class="ri-arrow-right-s-line text-[16px] sm:text-[20px] leading-[35px] sm:leading-[40px] font-semibold transition duration-300 ease-in-out"></i>
+      </button>
+    </div>
+  </div>
+
+  {{>partials/footer}} {{> partials/back-to-top}} {{>
+  partials/vendor-scripts}}
+</body>
+
+</html>
